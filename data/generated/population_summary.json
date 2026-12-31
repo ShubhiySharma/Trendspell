@@ -1,0 +1,126 @@
+{
+  "metadata": {
+    "generation_timestamp": "2026-12-31T05:56:14.814407+00:00",
+    "random_seed": 42,
+    "creator_count": 15,
+    "viewer_count": 150,
+    "relationship_count": 2250,
+    "model_version": "phase-1-v1",
+    "assumption_labels": {
+      "distributions": "provisional",
+      "budgets": "provisional",
+      "affinity_weights": "assumed",
+      "representativeness": "not nationally representative"
+    },
+    "affinity_weights": {
+      "niche_relevance": 0.35,
+      "language_compatibility": 0.25,
+      "shared_interest_similarity": 0.25,
+      "format_compatibility": 0.15
+    }
+  },
+  "summary": {
+    "assumption_notice": "Summary describes a synthetic population and is not nationally representative.",
+    "creator_statistics": {
+      "count": 15,
+      "by_niche": {
+        "Beauty": 4,
+        "Lifestyle": 3,
+        "Personal care": 3,
+        "Skincare": 5
+      },
+      "by_platform": {
+        "Instagram": 9,
+        "YouTube": 6
+      },
+      "by_language": {
+        "Bengali": 1,
+        "Bhojpuri": 1,
+        "English": 5,
+        "Gujarati": 2,
+        "Hindi": 7,
+        "Hinglish": 2,
+        "Kannada": 1,
+        "Malayalam": 1,
+        "Marathi": 1,
+        "Tamil": 3,
+        "Telugu": 3
+      },
+      "by_follower_range": {
+        "Macro": 1,
+        "Micro": 7,
+        "Mid-tier": 3,
+        "Nano": 4
+      }
+    },
+    "viewer_statistics": {
+      "count": 150,
+      "by_age": {
+        "18": 18,
+        "19": 19,
+        "20": 19,
+        "21": 19,
+        "22": 19,
+        "23": 18,
+        "24": 19,
+        "25": 19
+      },
+      "by_geographic_category": {
+        "Rural": 23,
+        "Tier 1": 45,
+        "Tier 2": 45,
+        "Tier 3": 37
+      },
+      "by_preferred_language": {
+        "Bengali": 13,
+        "Bhojpuri": 2,
+        "English": 27,
+        "Gujarati": 10,
+        "Hindi": 22,
+        "Hinglish": 29,
+        "Kannada": 6,
+        "Malayalam": 4,
+        "Marathi": 12,
+        "Tamil": 15,
+        "Telugu": 10
+      },
+      "by_major_interest": {
+        "Beauty": 32,
+        "Budget deals": 40,
+        "Cooking": 46,
+        "Entertainment": 37,
+        "Fashion": 35,
+        "Fitness": 30,
+        "Haircare": 35,
+        "Makeup": 43,
+        "Nutrition": 25,
+        "Personal care": 35,
+        "Shopping": 39,
+        "Skincare": 25,
+        "Technology": 36,
+        "Travel": 37,
+        "Wellness": 35
+      },
+      "monthly_discretionary_budget_distribution": {
+        "0-999": 1,
+        "1000-2499": 20,
+        "10000+": 19,
+        "2500-4999": 43,
+        "5000-9999": 67
+      }
+    },
+    "affinity_statistics": {
+      "minimum": 0.0,
+      "maximum": 0.71,
+      "mean": 0.2246300208888889,
+      "distribution": {
+        "0.0-0.2": 997,
+        "0.2-0.4": 1030,
+        "0.4-0.6": 220,
+        "0.6-0.8": 3,
+        "0.8-1.0": 0
+      },
+      "relationship_count": 2250
+    }
+  }
+}

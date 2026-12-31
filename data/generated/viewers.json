@@ -1,0 +1,4776 @@
+{
+  "metadata": {
+    "generation_timestamp": "2026-12-31T05:56:14.814407+00:00",
+    "random_seed": 42,
+    "creator_count": 15,
+    "viewer_count": 150,
+    "relationship_count": 2250,
+    "model_version": "phase-1-v1",
+    "assumption_labels": {
+      "distributions": "provisional",
+      "budgets": "provisional",
+      "affinity_weights": "assumed",
+      "representativeness": "not nationally representative"
+    },
+    "affinity_weights": {
+      "niche_relevance": 0.35,
+      "language_compatibility": 0.25,
+      "shared_interest_similarity": 0.25,
+      "format_compatibility": 0.15
+    }
+  },
+  "viewers": [
+    {
+      "viewer_id": "V001",
+      "age": 22,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Fitness",
+        "Beauty",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 6313.26,
+      "price_sensitivity": 0.616,
+      "creator_trust": 0.851,
+      "ad_tolerance": 0.253,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.737,
+      "content_format_preferences": [
+        "Reels",
+        "Stories",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V002",
+      "age": 23,
+      "state_or_region": "Indore, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Fashion",
+        "Cooking",
+        "Beauty",
+        "Skincare",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 3459.53,
+      "price_sensitivity": 0.903,
+      "creator_trust": 0.811,
+      "ad_tolerance": 0.759,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Beauty",
+        "Skincare",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.477,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V003",
+      "age": 19,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Budget deals",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 2329.6,
+      "price_sensitivity": 0.325,
+      "creator_trust": 0.565,
+      "ad_tolerance": 0.304,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion",
+        "Wellness",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.654,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V004",
+      "age": 24,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Budget deals",
+        "Fitness"
+      ],
+      "monthly_discretionary_budget": 2672.66,
+      "price_sensitivity": 0.559,
+      "creator_trust": 0.679,
+      "ad_tolerance": 0.521,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Skincare",
+        "Technology"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.284,
+      "content_format_preferences": [
+        "Short videos",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V005",
+      "age": 19,
+      "state_or_region": "Northern region, Uttar Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Makeup",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 7230.29,
+      "price_sensitivity": 0.498,
+      "creator_trust": 0.57,
+      "ad_tolerance": 0.756,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Wellness"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.93,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V006",
+      "age": 24,
+      "state_or_region": "Ahmedabad, Gujarat",
+      "city_type": "Tier 2",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "interests": [
+        "Travel",
+        "Fashion",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 4421.04,
+      "price_sensitivity": 0.277,
+      "creator_trust": 0.503,
+      "ad_tolerance": 0.25,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Haircare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.889,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V007",
+      "age": 24,
+      "state_or_region": "Pune, Maharashtra",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Fashion",
+        "Makeup",
+        "Beauty",
+        "Technology",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 10279.11,
+      "price_sensitivity": 0.433,
+      "creator_trust": 0.585,
+      "ad_tolerance": 0.838,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Nutrition",
+        "Wellness",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.229,
+      "content_format_preferences": [
+        "Reels",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V008",
+      "age": 20,
+      "state_or_region": "Guwahati, Assam",
+      "city_type": "Tier 3",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Entertainment",
+        "Shopping",
+        "Haircare",
+        "Makeup",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 1924.51,
+      "price_sensitivity": 0.715,
+      "creator_trust": 0.398,
+      "ad_tolerance": 0.335,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition",
+        "Skincare",
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.836,
+      "content_format_preferences": [
+        "Short videos",
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V009",
+      "age": 24,
+      "state_or_region": "Central region, Madhya Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Haircare",
+        "Fitness",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 9510.25,
+      "price_sensitivity": 0.463,
+      "creator_trust": 0.308,
+      "ad_tolerance": 0.689,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Personal care",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.655,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V010",
+      "age": 19,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Cooking",
+        "Entertainment",
+        "Travel",
+        "Personal care",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 9263.21,
+      "price_sensitivity": 0.776,
+      "creator_trust": 0.655,
+      "ad_tolerance": 0.268,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Fashion"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.349,
+      "content_format_preferences": [
+        "Posts",
+        "Long-form video",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V011",
+      "age": 19,
+      "state_or_region": "Western region, Maharashtra",
+      "city_type": "Rural",
+      "preferred_language": "Bhojpuri",
+      "understood_languages": [
+        "Bhojpuri",
+        "English"
+      ],
+      "interests": [
+        "Entertainment",
+        "Budget deals",
+        "Shopping",
+        "Haircare",
+        "Fitness"
+      ],
+      "monthly_discretionary_budget": 10589.17,
+      "price_sensitivity": 0.852,
+      "creator_trust": 0.814,
+      "ad_tolerance": 0.684,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Nutrition",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.364,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V012",
+      "age": 25,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Personal care",
+        "Cooking",
+        "Wellness",
+        "Budget deals",
+        "Nutrition"
+      ],
+      "monthly_discretionary_budget": 4978.61,
+      "price_sensitivity": 0.361,
+      "creator_trust": 0.796,
+      "ad_tolerance": 0.438,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Wellness",
+        "Nutrition",
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.764,
+      "content_format_preferences": [
+        "Posts",
+        "Stories",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V013",
+      "age": 21,
+      "state_or_region": "Bhopal, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Makeup",
+        "Fashion",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 7552.07,
+      "price_sensitivity": 0.744,
+      "creator_trust": 0.198,
+      "ad_tolerance": 0.406,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Beauty",
+        "Technology",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.607,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V014",
+      "age": 20,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Technology",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 9846.11,
+      "price_sensitivity": 0.917,
+      "creator_trust": 0.464,
+      "ad_tolerance": 0.661,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Nutrition",
+        "Haircare",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.61,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V015",
+      "age": 22,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Fashion",
+        "Budget deals",
+        "Technology",
+        "Fitness",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 6114.4,
+      "price_sensitivity": 0.269,
+      "creator_trust": 0.632,
+      "ad_tolerance": 0.202,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Personal care",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.546,
+      "content_format_preferences": [
+        "Reels",
+        "Stories",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V016",
+      "age": 25,
+      "state_or_region": "Indore, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Cooking",
+        "Fitness",
+        "Makeup",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 1729.02,
+      "price_sensitivity": 0.916,
+      "creator_trust": 0.318,
+      "ad_tolerance": 0.151,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Beauty",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.918,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V017",
+      "age": 20,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Haircare",
+        "Personal care",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 2718.38,
+      "price_sensitivity": 0.675,
+      "creator_trust": 0.711,
+      "ad_tolerance": 0.186,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty",
+        "Fashion",
+        "Technology"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.814,
+      "content_format_preferences": [
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V018",
+      "age": 19,
+      "state_or_region": "Lucknow, Uttar Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Malayalam",
+      "understood_languages": [
+        "Malayalam",
+        "English"
+      ],
+      "interests": [
+        "Travel",
+        "Haircare",
+        "Beauty",
+        "Shopping",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 8723.27,
+      "price_sensitivity": 0.493,
+      "creator_trust": 0.471,
+      "ad_tolerance": 0.378,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.579,
+      "content_format_preferences": [
+        "Long-form video",
+        "Reels",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V019",
+      "age": 23,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Travel",
+        "Personal care",
+        "Fitness",
+        "Technology",
+        "Nutrition"
+      ],
+      "monthly_discretionary_budget": 9379.89,
+      "price_sensitivity": 0.665,
+      "creator_trust": 0.392,
+      "ad_tolerance": 0.284,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion",
+        "Technology",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.901,
+      "content_format_preferences": [
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V020",
+      "age": 19,
+      "state_or_region": "Pune, Maharashtra",
+      "city_type": "Tier 2",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English"
+      ],
+      "interests": [
+        "Wellness",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 8946.66,
+      "price_sensitivity": 0.488,
+      "creator_trust": 0.81,
+      "ad_tolerance": 0.626,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Personal care",
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.407,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V021",
+      "age": 22,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Nutrition",
+        "Cooking",
+        "Haircare",
+        "Travel",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 3122.05,
+      "price_sensitivity": 0.734,
+      "creator_trust": 0.38,
+      "ad_tolerance": 0.536,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Technology",
+        "Haircare",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.555,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V022",
+      "age": 25,
+      "state_or_region": "Southern region, Tamil Nadu",
+      "city_type": "Rural",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Makeup",
+        "Entertainment",
+        "Haircare",
+        "Beauty"
+      ],
+      "monthly_discretionary_budget": 3082.35,
+      "price_sensitivity": 0.589,
+      "creator_trust": 0.693,
+      "ad_tolerance": 0.832,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Haircare",
+        "Personal care",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.593,
+      "content_format_preferences": [
+        "Posts",
+        "Short videos",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V023",
+      "age": 20,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Skincare",
+        "Travel",
+        "Nutrition",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 10117.23,
+      "price_sensitivity": 0.594,
+      "creator_trust": 0.805,
+      "ad_tolerance": 0.531,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Skincare",
+        "Technology"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.552,
+      "content_format_preferences": [
+        "Long-form video",
+        "Short videos",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V024",
+      "age": 25,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Fitness",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 9149.32,
+      "price_sensitivity": 0.914,
+      "creator_trust": 0.214,
+      "ad_tolerance": 0.286,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Skincare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.619,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V025",
+      "age": 20,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English"
+      ],
+      "interests": [
+        "Makeup",
+        "Technology",
+        "Shopping",
+        "Fitness",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 6761.35,
+      "price_sensitivity": 0.435,
+      "creator_trust": 0.211,
+      "ad_tolerance": 0.28,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Skincare",
+        "Fashion",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.614,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V026",
+      "age": 21,
+      "state_or_region": "Eastern region, West Bengal",
+      "city_type": "Rural",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Skincare",
+        "Haircare",
+        "Makeup",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 6377.32,
+      "price_sensitivity": 0.813,
+      "creator_trust": 0.298,
+      "ad_tolerance": 0.186,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Technology",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.369,
+      "content_format_preferences": [
+        "Short videos",
+        "Long-form video",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V027",
+      "age": 20,
+      "state_or_region": "Ahmedabad, Gujarat",
+      "city_type": "Tier 2",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Shopping",
+        "Travel",
+        "Entertainment",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 5484.78,
+      "price_sensitivity": 0.596,
+      "creator_trust": 0.21,
+      "ad_tolerance": 0.13,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty",
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.524,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V028",
+      "age": 18,
+      "state_or_region": "Central region, Madhya Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Cooking",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 5662.56,
+      "price_sensitivity": 0.56,
+      "creator_trust": 0.359,
+      "ad_tolerance": 0.848,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Skincare",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.527,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V029",
+      "age": 23,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Technology",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 9186.98,
+      "price_sensitivity": 0.635,
+      "creator_trust": 0.491,
+      "ad_tolerance": 0.336,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Nutrition",
+        "Wellness"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.442,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V030",
+      "age": 20,
+      "state_or_region": "Lucknow, Uttar Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Shopping",
+        "Cooking",
+        "Wellness",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 11379.32,
+      "price_sensitivity": 0.557,
+      "creator_trust": 0.674,
+      "ad_tolerance": 0.191,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Skincare",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.93,
+      "content_format_preferences": [
+        "Posts",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V031",
+      "age": 20,
+      "state_or_region": "Ahmedabad, Gujarat",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Beauty",
+        "Haircare",
+        "Entertainment",
+        "Wellness",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 4707.17,
+      "price_sensitivity": 0.588,
+      "creator_trust": 0.504,
+      "ad_tolerance": 0.443,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care",
+        "Haircare",
+        "Wellness"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.308,
+      "content_format_preferences": [
+        "Posts",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V032",
+      "age": 18,
+      "state_or_region": "Southern region, Tamil Nadu",
+      "city_type": "Rural",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Entertainment",
+        "Cooking",
+        "Nutrition",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 4984.35,
+      "price_sensitivity": 0.589,
+      "creator_trust": 0.399,
+      "ad_tolerance": 0.672,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.483,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V033",
+      "age": 22,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Skincare",
+        "Fashion",
+        "Travel",
+        "Wellness",
+        "Fitness"
+      ],
+      "monthly_discretionary_budget": 5502.12,
+      "price_sensitivity": 0.663,
+      "creator_trust": 0.802,
+      "ad_tolerance": 0.756,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Personal care",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.53,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V034",
+      "age": 23,
+      "state_or_region": "Guwahati, Assam",
+      "city_type": "Tier 3",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Beauty",
+        "Wellness",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 9826.69,
+      "price_sensitivity": 0.852,
+      "creator_trust": 0.435,
+      "ad_tolerance": 0.337,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness",
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.739,
+      "content_format_preferences": [
+        "Stories",
+        "Reels",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V035",
+      "age": 19,
+      "state_or_region": "Lucknow, Uttar Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English"
+      ],
+      "interests": [
+        "Travel",
+        "Beauty",
+        "Fitness"
+      ],
+      "monthly_discretionary_budget": 10816.18,
+      "price_sensitivity": 0.282,
+      "creator_trust": 0.747,
+      "ad_tolerance": 0.32,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Beauty"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.481,
+      "content_format_preferences": [
+        "Short videos",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V036",
+      "age": 18,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Personal care",
+        "Entertainment",
+        "Beauty"
+      ],
+      "monthly_discretionary_budget": 11025.11,
+      "price_sensitivity": 0.35,
+      "creator_trust": 0.496,
+      "ad_tolerance": 0.29,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Nutrition",
+        "Fashion",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.391,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V037",
+      "age": 21,
+      "state_or_region": "Surat, Gujarat",
+      "city_type": "Tier 3",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "English"
+      ],
+      "interests": [
+        "Budget deals",
+        "Fitness",
+        "Travel",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 3241.75,
+      "price_sensitivity": 0.65,
+      "creator_trust": 0.581,
+      "ad_tolerance": 0.845,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Fashion",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.421,
+      "content_format_preferences": [
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V038",
+      "age": 18,
+      "state_or_region": "Delhi, Delhi",
+      "city_type": "Tier 1",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Technology",
+        "Makeup",
+        "Cooking",
+        "Haircare",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 3345.65,
+      "price_sensitivity": 0.779,
+      "creator_trust": 0.726,
+      "ad_tolerance": 0.611,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Haircare",
+        "Wellness"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.303,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V039",
+      "age": 25,
+      "state_or_region": "Northern region, Uttar Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Travel",
+        "Personal care",
+        "Beauty",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 8779.51,
+      "price_sensitivity": 0.864,
+      "creator_trust": 0.424,
+      "ad_tolerance": 0.476,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Nutrition",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.404,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V040",
+      "age": 23,
+      "state_or_region": "Bhopal, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Beauty",
+        "Personal care",
+        "Cooking",
+        "Haircare",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 1135.33,
+      "price_sensitivity": 0.626,
+      "creator_trust": 0.491,
+      "ad_tolerance": 0.605,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Nutrition",
+        "Technology",
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.704,
+      "content_format_preferences": [
+        "Reels",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V041",
+      "age": 25,
+      "state_or_region": "Bengaluru, Karnataka",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Shopping",
+        "Nutrition"
+      ],
+      "monthly_discretionary_budget": 10947.41,
+      "price_sensitivity": 0.462,
+      "creator_trust": 0.456,
+      "ad_tolerance": 0.205,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Haircare",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.91,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V042",
+      "age": 23,
+      "state_or_region": "Delhi, Delhi",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Fitness",
+        "Wellness",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 2194.59,
+      "price_sensitivity": 0.593,
+      "creator_trust": 0.456,
+      "ad_tolerance": 0.814,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition",
+        "Fashion",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.225,
+      "content_format_preferences": [
+        "Short videos",
+        "Stories",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V043",
+      "age": 25,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Beauty",
+        "Budget deals",
+        "Fashion",
+        "Nutrition"
+      ],
+      "monthly_discretionary_budget": 11959.97,
+      "price_sensitivity": 0.827,
+      "creator_trust": 0.219,
+      "ad_tolerance": 0.259,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Wellness",
+        "Skincare",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.68,
+      "content_format_preferences": [
+        "Short videos",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V044",
+      "age": 21,
+      "state_or_region": "Surat, Gujarat",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Beauty",
+        "Technology",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 8605.03,
+      "price_sensitivity": 0.802,
+      "creator_trust": 0.597,
+      "ad_tolerance": 0.308,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Haircare",
+        "Fashion",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.938,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V045",
+      "age": 24,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Fashion",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 3460.84,
+      "price_sensitivity": 0.339,
+      "creator_trust": 0.466,
+      "ad_tolerance": 0.185,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.248,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V046",
+      "age": 23,
+      "state_or_region": "Jaipur, Rajasthan",
+      "city_type": "Tier 2",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Travel",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 14493.89,
+      "price_sensitivity": 0.843,
+      "creator_trust": 0.47,
+      "ad_tolerance": 0.181,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Fashion",
+        "Haircare",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.734,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V047",
+      "age": 24,
+      "state_or_region": "Mysuru, Karnataka",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Makeup",
+        "Shopping",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 6543.26,
+      "price_sensitivity": 0.319,
+      "creator_trust": 0.676,
+      "ad_tolerance": 0.74,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Wellness",
+        "Haircare",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.688,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V048",
+      "age": 25,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Kannada",
+      "understood_languages": [
+        "Kannada",
+        "English"
+      ],
+      "interests": [
+        "Travel",
+        "Beauty",
+        "Fashion",
+        "Fitness",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 9478.1,
+      "price_sensitivity": 0.315,
+      "creator_trust": 0.222,
+      "ad_tolerance": 0.654,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Fashion",
+        "Personal care",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.809,
+      "content_format_preferences": [
+        "Stories",
+        "Reels",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V049",
+      "age": 18,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Technology",
+        "Travel",
+        "Skincare",
+        "Makeup",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 7112.25,
+      "price_sensitivity": 0.407,
+      "creator_trust": 0.231,
+      "ad_tolerance": 0.734,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Wellness",
+        "Skincare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.476,
+      "content_format_preferences": [
+        "Posts",
+        "Short videos",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V050",
+      "age": 22,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "Hinglish"
+      ],
+      "interests": [
+        "Shopping",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 4154.4,
+      "price_sensitivity": 0.377,
+      "creator_trust": 0.257,
+      "ad_tolerance": 0.593,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Fashion",
+        "Skincare",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.252,
+      "content_format_preferences": [
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V051",
+      "age": 22,
+      "state_or_region": "Pune, Maharashtra",
+      "city_type": "Tier 2",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Fashion",
+        "Makeup",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 8328.53,
+      "price_sensitivity": 0.285,
+      "creator_trust": 0.211,
+      "ad_tolerance": 0.432,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Beauty",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.518,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V052",
+      "age": 24,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Fitness",
+        "Beauty",
+        "Makeup",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 4530.59,
+      "price_sensitivity": 0.67,
+      "creator_trust": 0.156,
+      "ad_tolerance": 0.326,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Technology",
+        "Fashion",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.358,
+      "content_format_preferences": [
+        "Reels",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V053",
+      "age": 19,
+      "state_or_region": "Bengaluru, Karnataka",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Personal care",
+        "Entertainment",
+        "Fitness",
+        "Nutrition",
+        "Haircare"
+      ],
+      "monthly_discretionary_budget": 5104.57,
+      "price_sensitivity": 0.305,
+      "creator_trust": 0.385,
+      "ad_tolerance": 0.422,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness",
+        "Skincare",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.503,
+      "content_format_preferences": [
+        "Reels",
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V054",
+      "age": 24,
+      "state_or_region": "Jaipur, Rajasthan",
+      "city_type": "Tier 2",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Cooking",
+        "Shopping",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 4886.46,
+      "price_sensitivity": 0.53,
+      "creator_trust": 0.209,
+      "ad_tolerance": 0.753,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Wellness",
+        "Skincare",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.759,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V055",
+      "age": 21,
+      "state_or_region": "Ahmedabad, Gujarat",
+      "city_type": "Tier 2",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Entertainment",
+        "Cooking",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 3387.26,
+      "price_sensitivity": 0.371,
+      "creator_trust": 0.265,
+      "ad_tolerance": 0.669,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Personal care",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.257,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V056",
+      "age": 23,
+      "state_or_region": "Bhopal, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "Hinglish"
+      ],
+      "interests": [
+        "Technology",
+        "Budget deals",
+        "Fashion",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 6394.47,
+      "price_sensitivity": 0.496,
+      "creator_trust": 0.206,
+      "ad_tolerance": 0.446,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.228,
+      "content_format_preferences": [
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V057",
+      "age": 21,
+      "state_or_region": "Jaipur, Rajasthan",
+      "city_type": "Tier 2",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "Hindi",
+        "Hinglish"
+      ],
+      "interests": [
+        "Wellness",
+        "Shopping",
+        "Nutrition",
+        "Travel",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 5020.39,
+      "price_sensitivity": 0.818,
+      "creator_trust": 0.778,
+      "ad_tolerance": 0.837,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Haircare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.263,
+      "content_format_preferences": [
+        "Stories",
+        "Short videos",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V058",
+      "age": 25,
+      "state_or_region": "Pune, Maharashtra",
+      "city_type": "Tier 2",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "Hinglish"
+      ],
+      "interests": [
+        "Fashion",
+        "Entertainment",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 8819.17,
+      "price_sensitivity": 0.703,
+      "creator_trust": 0.199,
+      "ad_tolerance": 0.171,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition",
+        "Technology"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.709,
+      "content_format_preferences": [
+        "Posts",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V059",
+      "age": 24,
+      "state_or_region": "Southern region, Tamil Nadu",
+      "city_type": "Rural",
+      "preferred_language": "Kannada",
+      "understood_languages": [
+        "Kannada",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Makeup",
+        "Budget deals",
+        "Travel",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 4370.94,
+      "price_sensitivity": 0.804,
+      "creator_trust": 0.76,
+      "ad_tolerance": 0.603,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Personal care",
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.822,
+      "content_format_preferences": [
+        "Reels",
+        "Long-form video",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V060",
+      "age": 25,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Makeup",
+        "Personal care",
+        "Haircare",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 1995.92,
+      "price_sensitivity": 0.841,
+      "creator_trust": 0.226,
+      "ad_tolerance": 0.678,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Haircare",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.826,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V061",
+      "age": 20,
+      "state_or_region": "Patna, Bihar",
+      "city_type": "Tier 2",
+      "preferred_language": "Kannada",
+      "understood_languages": [
+        "Kannada",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Personal care",
+        "Technology",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 4265.91,
+      "price_sensitivity": 0.754,
+      "creator_trust": 0.877,
+      "ad_tolerance": 0.558,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Personal care",
+        "Wellness",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.764,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V062",
+      "age": 24,
+      "state_or_region": "Visakhapatnam, Andhra Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Entertainment",
+        "Technology",
+        "Haircare",
+        "Fashion",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 12527.37,
+      "price_sensitivity": 0.822,
+      "creator_trust": 0.751,
+      "ad_tolerance": 0.204,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Technology",
+        "Haircare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.388,
+      "content_format_preferences": [
+        "Posts",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V063",
+      "age": 18,
+      "state_or_region": "Jaipur, Rajasthan",
+      "city_type": "Tier 2",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Makeup",
+        "Wellness",
+        "Nutrition"
+      ],
+      "monthly_discretionary_budget": 9236.1,
+      "price_sensitivity": 0.869,
+      "creator_trust": 0.848,
+      "ad_tolerance": 0.411,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.497,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V064",
+      "age": 23,
+      "state_or_region": "Indore, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Bhojpuri",
+      "understood_languages": [
+        "Bhojpuri",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Cooking",
+        "Personal care",
+        "Technology",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 5002.95,
+      "price_sensitivity": 0.254,
+      "creator_trust": 0.209,
+      "ad_tolerance": 0.292,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Technology",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.826,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V065",
+      "age": 18,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Fitness",
+        "Budget deals",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 6832.49,
+      "price_sensitivity": 0.653,
+      "creator_trust": 0.689,
+      "ad_tolerance": 0.318,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Technology",
+        "Skincare",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.201,
+      "content_format_preferences": [
+        "Posts",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V066",
+      "age": 21,
+      "state_or_region": "Southern region, Tamil Nadu",
+      "city_type": "Rural",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Nutrition",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 6873.83,
+      "price_sensitivity": 0.937,
+      "creator_trust": 0.34,
+      "ad_tolerance": 0.112,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.791,
+      "content_format_preferences": [
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V067",
+      "age": 25,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "English"
+      ],
+      "interests": [
+        "Skincare",
+        "Fashion",
+        "Nutrition"
+      ],
+      "monthly_discretionary_budget": 2825.76,
+      "price_sensitivity": 0.344,
+      "creator_trust": 0.687,
+      "ad_tolerance": 0.808,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.228,
+      "content_format_preferences": [
+        "Stories",
+        "Posts",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V068",
+      "age": 24,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "Kannada",
+      "understood_languages": [
+        "Kannada",
+        "English"
+      ],
+      "interests": [
+        "Makeup",
+        "Skincare",
+        "Cooking",
+        "Budget deals",
+        "Haircare"
+      ],
+      "monthly_discretionary_budget": 3522.65,
+      "price_sensitivity": 0.81,
+      "creator_trust": 0.478,
+      "ad_tolerance": 0.4,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.53,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V069",
+      "age": 20,
+      "state_or_region": "Western region, Maharashtra",
+      "city_type": "Rural",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Cooking",
+        "Beauty",
+        "Travel",
+        "Fitness"
+      ],
+      "monthly_discretionary_budget": 2224.92,
+      "price_sensitivity": 0.48,
+      "creator_trust": 0.372,
+      "ad_tolerance": 0.434,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Nutrition"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.738,
+      "content_format_preferences": [
+        "Short videos",
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V070",
+      "age": 20,
+      "state_or_region": "Chennai, Tamil Nadu",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Shopping",
+        "Fitness",
+        "Makeup",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 8995.72,
+      "price_sensitivity": 0.726,
+      "creator_trust": 0.865,
+      "ad_tolerance": 0.207,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Beauty"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.656,
+      "content_format_preferences": [
+        "Stories",
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V071",
+      "age": 21,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Fashion",
+        "Fitness",
+        "Shopping",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 8447.07,
+      "price_sensitivity": 0.652,
+      "creator_trust": 0.547,
+      "ad_tolerance": 0.399,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care",
+        "Wellness",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.687,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V072",
+      "age": 18,
+      "state_or_region": "Northern region, Uttar Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Makeup",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 2385.86,
+      "price_sensitivity": 0.847,
+      "creator_trust": 0.489,
+      "ad_tolerance": 0.774,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Technology",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.534,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V073",
+      "age": 19,
+      "state_or_region": "Central region, Madhya Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "English"
+      ],
+      "interests": [
+        "Technology",
+        "Personal care",
+        "Travel",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 8860.94,
+      "price_sensitivity": 0.416,
+      "creator_trust": 0.521,
+      "ad_tolerance": 0.371,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Personal care",
+        "Nutrition",
+        "Technology"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.629,
+      "content_format_preferences": [
+        "Short videos",
+        "Reels",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V074",
+      "age": 20,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Nutrition",
+        "Fitness",
+        "Cooking",
+        "Technology",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 5160.4,
+      "price_sensitivity": 0.612,
+      "creator_trust": 0.246,
+      "ad_tolerance": 0.722,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.613,
+      "content_format_preferences": [
+        "Reels",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V075",
+      "age": 22,
+      "state_or_region": "Eastern region, West Bengal",
+      "city_type": "Rural",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Nutrition",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 11914.76,
+      "price_sensitivity": 0.613,
+      "creator_trust": 0.363,
+      "ad_tolerance": 0.159,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Personal care",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.347,
+      "content_format_preferences": [
+        "Short videos",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V076",
+      "age": 23,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Personal care",
+        "Budget deals",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 2034.75,
+      "price_sensitivity": 0.914,
+      "creator_trust": 0.728,
+      "ad_tolerance": 0.298,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness",
+        "Nutrition",
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.358,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V077",
+      "age": 21,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Budget deals",
+        "Makeup",
+        "Wellness",
+        "Haircare"
+      ],
+      "monthly_discretionary_budget": 2646.95,
+      "price_sensitivity": 0.541,
+      "creator_trust": 0.498,
+      "ad_tolerance": 0.355,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition",
+        "Personal care",
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.308,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V078",
+      "age": 25,
+      "state_or_region": "Surat, Gujarat",
+      "city_type": "Tier 3",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Fashion",
+        "Haircare"
+      ],
+      "monthly_discretionary_budget": 2175.57,
+      "price_sensitivity": 0.453,
+      "creator_trust": 0.438,
+      "ad_tolerance": 0.562,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Beauty",
+        "Personal care"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.386,
+      "content_format_preferences": [
+        "Short videos",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V079",
+      "age": 21,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English",
+        "Hindi",
+        "Hinglish"
+      ],
+      "interests": [
+        "Wellness",
+        "Makeup",
+        "Entertainment",
+        "Skincare",
+        "Beauty"
+      ],
+      "monthly_discretionary_budget": 4170.05,
+      "price_sensitivity": 0.285,
+      "creator_trust": 0.521,
+      "ad_tolerance": 0.762,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Technology",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.691,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V080",
+      "age": 18,
+      "state_or_region": "Visakhapatnam, Andhra Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Entertainment",
+        "Makeup",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 1718.02,
+      "price_sensitivity": 0.643,
+      "creator_trust": 0.422,
+      "ad_tolerance": 0.316,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Nutrition",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.49,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V081",
+      "age": 24,
+      "state_or_region": "Bengaluru, Karnataka",
+      "city_type": "Tier 1",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Fitness",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 6511.56,
+      "price_sensitivity": 0.531,
+      "creator_trust": 0.18,
+      "ad_tolerance": 0.129,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.735,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V082",
+      "age": 24,
+      "state_or_region": "Chennai, Tamil Nadu",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Fashion",
+        "Shopping",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 9421.24,
+      "price_sensitivity": 0.623,
+      "creator_trust": 0.682,
+      "ad_tolerance": 0.325,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.812,
+      "content_format_preferences": [
+        "Long-form video",
+        "Posts",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V083",
+      "age": 21,
+      "state_or_region": "Northern region, Uttar Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Shopping",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 5295.95,
+      "price_sensitivity": 0.617,
+      "creator_trust": 0.691,
+      "ad_tolerance": 0.681,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Haircare",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.485,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V084",
+      "age": 19,
+      "state_or_region": "Visakhapatnam, Andhra Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Personal care",
+        "Fitness",
+        "Travel",
+        "Haircare",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 3013.79,
+      "price_sensitivity": 0.478,
+      "creator_trust": 0.647,
+      "ad_tolerance": 0.494,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Technology",
+        "Nutrition",
+        "Wellness"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.435,
+      "content_format_preferences": [
+        "Reels",
+        "Short videos",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V085",
+      "age": 19,
+      "state_or_region": "Patna, Bihar",
+      "city_type": "Tier 2",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Shopping",
+        "Wellness",
+        "Haircare",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 7507.07,
+      "price_sensitivity": 0.592,
+      "creator_trust": 0.51,
+      "ad_tolerance": 0.52,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.901,
+      "content_format_preferences": [
+        "Long-form video",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V086",
+      "age": 21,
+      "state_or_region": "Delhi, Delhi",
+      "city_type": "Tier 1",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English"
+      ],
+      "interests": [
+        "Cooking",
+        "Entertainment",
+        "Personal care",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 7103.48,
+      "price_sensitivity": 0.773,
+      "creator_trust": 0.31,
+      "ad_tolerance": 0.721,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.403,
+      "content_format_preferences": [
+        "Reels",
+        "Long-form video",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V087",
+      "age": 23,
+      "state_or_region": "Mysuru, Karnataka",
+      "city_type": "Tier 3",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hindi",
+        "Hinglish"
+      ],
+      "interests": [
+        "Budget deals",
+        "Haircare",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 7398.42,
+      "price_sensitivity": 0.346,
+      "creator_trust": 0.873,
+      "ad_tolerance": 0.833,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.318,
+      "content_format_preferences": [
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V088",
+      "age": 24,
+      "state_or_region": "Pune, Maharashtra",
+      "city_type": "Tier 2",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Budget deals",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 10380.14,
+      "price_sensitivity": 0.373,
+      "creator_trust": 0.84,
+      "ad_tolerance": 0.848,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.498,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V089",
+      "age": 25,
+      "state_or_region": "Guwahati, Assam",
+      "city_type": "Tier 3",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "Hindi"
+      ],
+      "interests": [
+        "Shopping",
+        "Entertainment",
+        "Beauty",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 9804.29,
+      "price_sensitivity": 0.578,
+      "creator_trust": 0.295,
+      "ad_tolerance": 0.184,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Technology",
+        "Wellness"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.322,
+      "content_format_preferences": [
+        "Posts",
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V090",
+      "age": 23,
+      "state_or_region": "Bengaluru, Karnataka",
+      "city_type": "Tier 1",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English"
+      ],
+      "interests": [
+        "Personal care",
+        "Shopping",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 7257.43,
+      "price_sensitivity": 0.379,
+      "creator_trust": 0.255,
+      "ad_tolerance": 0.343,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.386,
+      "content_format_preferences": [
+        "Reels",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V091",
+      "age": 23,
+      "state_or_region": "Kota, Rajasthan",
+      "city_type": "Tier 3",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Makeup",
+        "Shopping",
+        "Travel",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 7240.25,
+      "price_sensitivity": 0.576,
+      "creator_trust": 0.27,
+      "ad_tolerance": 0.615,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.892,
+      "content_format_preferences": [
+        "Long-form video",
+        "Short videos",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V092",
+      "age": 18,
+      "state_or_region": "Mysuru, Karnataka",
+      "city_type": "Tier 3",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "Hindi"
+      ],
+      "interests": [
+        "Personal care",
+        "Wellness",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 9009.31,
+      "price_sensitivity": 0.828,
+      "creator_trust": 0.721,
+      "ad_tolerance": 0.61,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Wellness",
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.647,
+      "content_format_preferences": [
+        "Posts",
+        "Stories",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V093",
+      "age": 22,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Skincare",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 3964.66,
+      "price_sensitivity": 0.614,
+      "creator_trust": 0.237,
+      "ad_tolerance": 0.254,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Haircare",
+        "Fashion",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.637,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V094",
+      "age": 22,
+      "state_or_region": "Eastern region, West Bengal",
+      "city_type": "Rural",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English"
+      ],
+      "interests": [
+        "Nutrition",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 8212.3,
+      "price_sensitivity": 0.655,
+      "creator_trust": 0.184,
+      "ad_tolerance": 0.358,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Fashion",
+        "Wellness",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.248,
+      "content_format_preferences": [
+        "Long-form video",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V095",
+      "age": 18,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Cooking",
+        "Budget deals",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 2025.53,
+      "price_sensitivity": 0.925,
+      "creator_trust": 0.806,
+      "ad_tolerance": 0.2,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Nutrition",
+        "Personal care",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.845,
+      "content_format_preferences": [
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V096",
+      "age": 25,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Technology",
+        "Skincare",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 5789.3,
+      "price_sensitivity": 0.826,
+      "creator_trust": 0.336,
+      "ad_tolerance": 0.36,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Fashion"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.407,
+      "content_format_preferences": [
+        "Posts",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V097",
+      "age": 23,
+      "state_or_region": "Indore, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "Hindi"
+      ],
+      "interests": [
+        "Beauty",
+        "Entertainment",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 1632.64,
+      "price_sensitivity": 0.557,
+      "creator_trust": 0.555,
+      "ad_tolerance": 0.666,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Technology"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.782,
+      "content_format_preferences": [
+        "Reels",
+        "Short videos",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V098",
+      "age": 23,
+      "state_or_region": "Surat, Gujarat",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Shopping",
+        "Entertainment",
+        "Cooking",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 3117.83,
+      "price_sensitivity": 0.46,
+      "creator_trust": 0.196,
+      "ad_tolerance": 0.811,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Haircare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.86,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V099",
+      "age": 19,
+      "state_or_region": "Eastern region, West Bengal",
+      "city_type": "Rural",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Budget deals",
+        "Entertainment",
+        "Fitness",
+        "Nutrition"
+      ],
+      "monthly_discretionary_budget": 4369.07,
+      "price_sensitivity": 0.778,
+      "creator_trust": 0.505,
+      "ad_tolerance": 0.737,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Nutrition",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.426,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V100",
+      "age": 21,
+      "state_or_region": "Mysuru, Karnataka",
+      "city_type": "Tier 3",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "Hindi"
+      ],
+      "interests": [
+        "Haircare",
+        "Makeup",
+        "Entertainment",
+        "Fashion",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 1722.52,
+      "price_sensitivity": 0.514,
+      "creator_trust": 0.604,
+      "ad_tolerance": 0.13,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Technology"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.255,
+      "content_format_preferences": [
+        "Reels",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V101",
+      "age": 22,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Kannada",
+      "understood_languages": [
+        "Kannada",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Entertainment",
+        "Haircare",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 7672.52,
+      "price_sensitivity": 0.528,
+      "creator_trust": 0.329,
+      "ad_tolerance": 0.341,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Technology"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.412,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V102",
+      "age": 18,
+      "state_or_region": "Patna, Bihar",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Wellness",
+        "Beauty",
+        "Cooking",
+        "Travel",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 6095.37,
+      "price_sensitivity": 0.405,
+      "creator_trust": 0.259,
+      "ad_tolerance": 0.296,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Haircare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.901,
+      "content_format_preferences": [
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V103",
+      "age": 20,
+      "state_or_region": "Ahmedabad, Gujarat",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Wellness",
+        "Nutrition",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 8040.47,
+      "price_sensitivity": 0.497,
+      "creator_trust": 0.255,
+      "ad_tolerance": 0.51,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Wellness",
+        "Personal care",
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.338,
+      "content_format_preferences": [
+        "Stories",
+        "Posts",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V104",
+      "age": 18,
+      "state_or_region": "Lucknow, Uttar Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Fitness",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 3100.12,
+      "price_sensitivity": 0.569,
+      "creator_trust": 0.195,
+      "ad_tolerance": 0.578,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Haircare",
+        "Skincare",
+        "Wellness"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.9,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V105",
+      "age": 25,
+      "state_or_region": "Bhopal, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Skincare",
+        "Entertainment",
+        "Nutrition",
+        "Travel",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 11145.96,
+      "price_sensitivity": 0.617,
+      "creator_trust": 0.331,
+      "ad_tolerance": 0.565,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion",
+        "Skincare",
+        "Technology"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.389,
+      "content_format_preferences": [
+        "Stories",
+        "Short videos",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V106",
+      "age": 19,
+      "state_or_region": "Chennai, Tamil Nadu",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Shopping",
+        "Haircare",
+        "Travel",
+        "Technology",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 4617.64,
+      "price_sensitivity": 0.514,
+      "creator_trust": 0.507,
+      "ad_tolerance": 0.578,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Beauty",
+        "Wellness",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.727,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V107",
+      "age": 18,
+      "state_or_region": "Indore, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Telugu",
+      "understood_languages": [
+        "Telugu",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Haircare",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 10728.03,
+      "price_sensitivity": 0.644,
+      "creator_trust": 0.175,
+      "ad_tolerance": 0.797,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Technology",
+        "Personal care",
+        "Skincare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.436,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V108",
+      "age": 21,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "Hindi"
+      ],
+      "interests": [
+        "Personal care",
+        "Shopping",
+        "Haircare",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 8207.65,
+      "price_sensitivity": 0.492,
+      "creator_trust": 0.223,
+      "ad_tolerance": 0.274,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.257,
+      "content_format_preferences": [
+        "Short videos",
+        "Reels",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V109",
+      "age": 21,
+      "state_or_region": "Mysuru, Karnataka",
+      "city_type": "Tier 3",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "Hindi"
+      ],
+      "interests": [
+        "Nutrition",
+        "Fitness",
+        "Technology",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 2042.43,
+      "price_sensitivity": 0.358,
+      "creator_trust": 0.684,
+      "ad_tolerance": 0.575,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Nutrition",
+        "Skincare",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.755,
+      "content_format_preferences": [
+        "Short videos",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V110",
+      "age": 21,
+      "state_or_region": "Delhi, Delhi",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Fashion",
+        "Cooking",
+        "Makeup",
+        "Beauty",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 2230.75,
+      "price_sensitivity": 0.313,
+      "creator_trust": 0.566,
+      "ad_tolerance": 0.548,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Personal care"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.788,
+      "content_format_preferences": [
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V111",
+      "age": 20,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Shopping",
+        "Nutrition",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 5415.05,
+      "price_sensitivity": 0.294,
+      "creator_trust": 0.476,
+      "ad_tolerance": 0.416,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Nutrition",
+        "Beauty",
+        "Technology"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.563,
+      "content_format_preferences": [
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V112",
+      "age": 22,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "Hinglish"
+      ],
+      "interests": [
+        "Wellness",
+        "Beauty",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 9040.88,
+      "price_sensitivity": 0.481,
+      "creator_trust": 0.401,
+      "ad_tolerance": 0.712,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Skincare",
+        "Haircare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.845,
+      "content_format_preferences": [
+        "Posts",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V113",
+      "age": 22,
+      "state_or_region": "Surat, Gujarat",
+      "city_type": "Tier 3",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Fashion",
+        "Makeup",
+        "Travel",
+        "Cooking",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 4271.96,
+      "price_sensitivity": 0.902,
+      "creator_trust": 0.3,
+      "ad_tolerance": 0.848,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Haircare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.335,
+      "content_format_preferences": [
+        "Long-form video",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V114",
+      "age": 20,
+      "state_or_region": "Chennai, Tamil Nadu",
+      "city_type": "Tier 1",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Technology",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 7134.42,
+      "price_sensitivity": 0.751,
+      "creator_trust": 0.742,
+      "ad_tolerance": 0.155,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Technology",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.943,
+      "content_format_preferences": [
+        "Long-form video",
+        "Short videos",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V115",
+      "age": 20,
+      "state_or_region": "Varanasi, Uttar Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Nutrition",
+        "Skincare",
+        "Cooking",
+        "Fashion",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 6621.33,
+      "price_sensitivity": 0.644,
+      "creator_trust": 0.634,
+      "ad_tolerance": 0.585,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty",
+        "Skincare",
+        "Technology"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.925,
+      "content_format_preferences": [
+        "Long-form video",
+        "Short videos",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V116",
+      "age": 22,
+      "state_or_region": "Delhi, Delhi",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Wellness",
+        "Fashion",
+        "Fitness"
+      ],
+      "monthly_discretionary_budget": 2241.24,
+      "price_sensitivity": 0.541,
+      "creator_trust": 0.871,
+      "ad_tolerance": 0.187,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care",
+        "Technology"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.906,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V117",
+      "age": 19,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Fashion",
+        "Wellness",
+        "Beauty",
+        "Technology",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 1309.3,
+      "price_sensitivity": 0.49,
+      "creator_trust": 0.232,
+      "ad_tolerance": 0.7,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Beauty",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.897,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V118",
+      "age": 22,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Wellness",
+        "Haircare",
+        "Cooking",
+        "Fitness",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 8100.84,
+      "price_sensitivity": 0.868,
+      "creator_trust": 0.487,
+      "ad_tolerance": 0.422,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.203,
+      "content_format_preferences": [
+        "Stories",
+        "Posts",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V119",
+      "age": 22,
+      "state_or_region": "Central region, Madhya Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "Hindi"
+      ],
+      "interests": [
+        "Fashion",
+        "Entertainment",
+        "Haircare"
+      ],
+      "monthly_discretionary_budget": 4473.41,
+      "price_sensitivity": 0.525,
+      "creator_trust": 0.236,
+      "ad_tolerance": 0.364,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Beauty",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.543,
+      "content_format_preferences": [
+        "Stories",
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V120",
+      "age": 23,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "Malayalam",
+      "understood_languages": [
+        "Malayalam",
+        "English"
+      ],
+      "interests": [
+        "Haircare",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 4731.4,
+      "price_sensitivity": 0.347,
+      "creator_trust": 0.438,
+      "ad_tolerance": 0.239,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.677,
+      "content_format_preferences": [
+        "Short videos",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V121",
+      "age": 21,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Technology",
+        "Wellness",
+        "Shopping",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 9212.76,
+      "price_sensitivity": 0.925,
+      "creator_trust": 0.529,
+      "ad_tolerance": 0.471,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Skincare",
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.714,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V122",
+      "age": 24,
+      "state_or_region": "Bhopal, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Cooking",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 3146.85,
+      "price_sensitivity": 0.452,
+      "creator_trust": 0.736,
+      "ad_tolerance": 0.524,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.779,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V123",
+      "age": 19,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Nutrition",
+        "Technology",
+        "Cooking",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 3717.7,
+      "price_sensitivity": 0.95,
+      "creator_trust": 0.487,
+      "ad_tolerance": 0.361,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Technology",
+        "Fashion",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.813,
+      "content_format_preferences": [
+        "Reels",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V124",
+      "age": 20,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Technology",
+        "Travel",
+        "Shopping",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 9186.42,
+      "price_sensitivity": 0.814,
+      "creator_trust": 0.578,
+      "ad_tolerance": 0.499,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.648,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V125",
+      "age": 22,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Personal care",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 2560.41,
+      "price_sensitivity": 0.475,
+      "creator_trust": 0.336,
+      "ad_tolerance": 0.733,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Skincare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.495,
+      "content_format_preferences": [
+        "Short videos",
+        "Posts",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V126",
+      "age": 23,
+      "state_or_region": "Guwahati, Assam",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Beauty",
+        "Budget deals",
+        "Cooking",
+        "Entertainment",
+        "Fitness"
+      ],
+      "monthly_discretionary_budget": 6295.37,
+      "price_sensitivity": 0.858,
+      "creator_trust": 0.785,
+      "ad_tolerance": 0.17,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion",
+        "Wellness",
+        "Personal care"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.929,
+      "content_format_preferences": [
+        "Stories",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V127",
+      "age": 24,
+      "state_or_region": "Visakhapatnam, Andhra Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Wellness",
+        "Makeup",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 10619.99,
+      "price_sensitivity": 0.784,
+      "creator_trust": 0.184,
+      "ad_tolerance": 0.57,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Wellness",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.828,
+      "content_format_preferences": [
+        "Short videos",
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V128",
+      "age": 21,
+      "state_or_region": "Western region, Maharashtra",
+      "city_type": "Rural",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Haircare",
+        "Travel",
+        "Personal care",
+        "Budget deals",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 3343.8,
+      "price_sensitivity": 0.51,
+      "creator_trust": 0.828,
+      "ad_tolerance": 0.224,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.497,
+      "content_format_preferences": [
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V129",
+      "age": 20,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Haircare",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 983.54,
+      "price_sensitivity": 0.491,
+      "creator_trust": 0.24,
+      "ad_tolerance": 0.745,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Personal care"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.721,
+      "content_format_preferences": [
+        "Short videos",
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V130",
+      "age": 24,
+      "state_or_region": "Western region, Maharashtra",
+      "city_type": "Rural",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Beauty",
+        "Fashion"
+      ],
+      "monthly_discretionary_budget": 1908.52,
+      "price_sensitivity": 0.644,
+      "creator_trust": 0.608,
+      "ad_tolerance": 0.223,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Fashion",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.463,
+      "content_format_preferences": [
+        "Short videos",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V131",
+      "age": 25,
+      "state_or_region": "Ahmedabad, Gujarat",
+      "city_type": "Tier 2",
+      "preferred_language": "Malayalam",
+      "understood_languages": [
+        "Malayalam",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Entertainment",
+        "Beauty"
+      ],
+      "monthly_discretionary_budget": 3853.42,
+      "price_sensitivity": 0.348,
+      "creator_trust": 0.358,
+      "ad_tolerance": 0.163,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.615,
+      "content_format_preferences": [
+        "Stories",
+        "Long-form video",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V132",
+      "age": 19,
+      "state_or_region": "Northern region, Uttar Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English",
+        "Hinglish"
+      ],
+      "interests": [
+        "Travel",
+        "Fitness",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 3271.66,
+      "price_sensitivity": 0.697,
+      "creator_trust": 0.203,
+      "ad_tolerance": 0.767,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Skincare",
+        "Nutrition",
+        "Beauty"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.209,
+      "content_format_preferences": [
+        "Stories",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V133",
+      "age": 18,
+      "state_or_region": "Mumbai, Maharashtra",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish"
+      ],
+      "interests": [
+        "Fashion",
+        "Nutrition",
+        "Budget deals",
+        "Personal care",
+        "Wellness"
+      ],
+      "monthly_discretionary_budget": 3077.48,
+      "price_sensitivity": 0.896,
+      "creator_trust": 0.862,
+      "ad_tolerance": 0.398,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.415,
+      "content_format_preferences": [
+        "Reels",
+        "Posts",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V134",
+      "age": 24,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "Hinglish",
+      "understood_languages": [
+        "Hinglish",
+        "English"
+      ],
+      "interests": [
+        "Makeup",
+        "Beauty",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 3953.44,
+      "price_sensitivity": 0.661,
+      "creator_trust": 0.722,
+      "ad_tolerance": 0.587,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Haircare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.682,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V135",
+      "age": 19,
+      "state_or_region": "Indore, Madhya Pradesh",
+      "city_type": "Tier 2",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "Hindi"
+      ],
+      "interests": [
+        "Beauty",
+        "Wellness",
+        "Shopping",
+        "Cooking",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 7644.51,
+      "price_sensitivity": 0.365,
+      "creator_trust": 0.865,
+      "ad_tolerance": 0.492,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Personal care",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.787,
+      "content_format_preferences": [
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V136",
+      "age": 19,
+      "state_or_region": "Surat, Gujarat",
+      "city_type": "Tier 3",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Travel",
+        "Beauty",
+        "Cooking",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 12873.48,
+      "price_sensitivity": 0.689,
+      "creator_trust": 0.522,
+      "ad_tolerance": 0.483,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Nutrition",
+        "Personal care"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.242,
+      "content_format_preferences": [
+        "Reels",
+        "Long-form video",
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V137",
+      "age": 25,
+      "state_or_region": "Ahmedabad, Gujarat",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Haircare",
+        "Travel"
+      ],
+      "monthly_discretionary_budget": 5215.18,
+      "price_sensitivity": 0.518,
+      "creator_trust": 0.263,
+      "ad_tolerance": 0.798,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Skincare",
+        "Technology",
+        "Nutrition"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.843,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V138",
+      "age": 18,
+      "state_or_region": "Surat, Gujarat",
+      "city_type": "Tier 3",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Makeup",
+        "Technology",
+        "Beauty",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 9044.86,
+      "price_sensitivity": 0.937,
+      "creator_trust": 0.866,
+      "ad_tolerance": 0.152,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty",
+        "Fashion"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.549,
+      "content_format_preferences": [
+        "Reels",
+        "Short videos",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V139",
+      "age": 21,
+      "state_or_region": "Patna, Bihar",
+      "city_type": "Tier 2",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi",
+        "English"
+      ],
+      "interests": [
+        "Haircare",
+        "Makeup",
+        "Shopping",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 10752.1,
+      "price_sensitivity": 0.782,
+      "creator_trust": 0.334,
+      "ad_tolerance": 0.105,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Haircare",
+        "Technology",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.508,
+      "content_format_preferences": [
+        "Stories",
+        "Short videos",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V140",
+      "age": 22,
+      "state_or_region": "Bengaluru, Karnataka",
+      "city_type": "Tier 1",
+      "preferred_language": "Tamil",
+      "understood_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Cooking",
+        "Budget deals"
+      ],
+      "monthly_discretionary_budget": 13250.64,
+      "price_sensitivity": 0.544,
+      "creator_trust": 0.871,
+      "ad_tolerance": 0.829,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Fashion",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.307,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V141",
+      "age": 22,
+      "state_or_region": "Northern region, Uttar Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Malayalam",
+      "understood_languages": [
+        "Malayalam",
+        "Hinglish"
+      ],
+      "interests": [
+        "Wellness",
+        "Travel",
+        "Beauty",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 6149.44,
+      "price_sensitivity": 0.554,
+      "creator_trust": 0.873,
+      "ad_tolerance": 0.278,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Personal care"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.396,
+      "content_format_preferences": [
+        "Stories",
+        "Reels",
+        "Long-form video"
+      ]
+    },
+    {
+      "viewer_id": "V142",
+      "age": 19,
+      "state_or_region": "Patna, Bihar",
+      "city_type": "Tier 2",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Haircare",
+        "Personal care"
+      ],
+      "monthly_discretionary_budget": 5162.44,
+      "price_sensitivity": 0.535,
+      "creator_trust": 0.552,
+      "ad_tolerance": 0.823,
+      "shopping_frequency": "Weekly",
+      "product_preferences": [
+        "Beauty",
+        "Technology",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.356,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V143",
+      "age": 18,
+      "state_or_region": "Coimbatore, Tamil Nadu",
+      "city_type": "Tier 2",
+      "preferred_language": "Kannada",
+      "understood_languages": [
+        "Kannada",
+        "English"
+      ],
+      "interests": [
+        "Haircare",
+        "Technology"
+      ],
+      "monthly_discretionary_budget": 5609.29,
+      "price_sensitivity": 0.724,
+      "creator_trust": 0.345,
+      "ad_tolerance": 0.843,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Personal care",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.223,
+      "content_format_preferences": [
+        "Short videos",
+        "Long-form video",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V144",
+      "age": 24,
+      "state_or_region": "Hyderabad, Telangana",
+      "city_type": "Tier 1",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Skincare",
+        "Entertainment"
+      ],
+      "monthly_discretionary_budget": 4333.16,
+      "price_sensitivity": 0.691,
+      "creator_trust": 0.634,
+      "ad_tolerance": 0.537,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Personal care"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.394,
+      "content_format_preferences": [
+        "Stories"
+      ]
+    },
+    {
+      "viewer_id": "V145",
+      "age": 22,
+      "state_or_region": "Delhi, Delhi",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English"
+      ],
+      "interests": [
+        "Beauty",
+        "Technology",
+        "Cooking"
+      ],
+      "monthly_discretionary_budget": 11291.75,
+      "price_sensitivity": 0.553,
+      "creator_trust": 0.693,
+      "ad_tolerance": 0.472,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Beauty",
+        "Skincare"
+      ],
+      "purchase_research_habit": "Low",
+      "discount_responsiveness": 0.487,
+      "content_format_preferences": [
+        "Reels",
+        "Short videos"
+      ]
+    },
+    {
+      "viewer_id": "V146",
+      "age": 18,
+      "state_or_region": "Bengaluru, Karnataka",
+      "city_type": "Tier 1",
+      "preferred_language": "English",
+      "understood_languages": [
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Wellness",
+        "Personal care",
+        "Skincare",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 1829.81,
+      "price_sensitivity": 0.446,
+      "creator_trust": 0.253,
+      "ad_tolerance": 0.25,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Haircare",
+        "Wellness",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.863,
+      "content_format_preferences": [
+        "Stories",
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V147",
+      "age": 25,
+      "state_or_region": "Visakhapatnam, Andhra Pradesh",
+      "city_type": "Tier 3",
+      "preferred_language": "Marathi",
+      "understood_languages": [
+        "Marathi",
+        "English"
+      ],
+      "interests": [
+        "Nutrition",
+        "Cooking",
+        "Wellness",
+        "Fashion",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 3889.04,
+      "price_sensitivity": 0.403,
+      "creator_trust": 0.822,
+      "ad_tolerance": 0.684,
+      "shopping_frequency": "Frequent",
+      "product_preferences": [
+        "Wellness",
+        "Haircare",
+        "Personal care"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.244,
+      "content_format_preferences": [
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V148",
+      "age": 25,
+      "state_or_region": "Bengaluru, Karnataka",
+      "city_type": "Tier 1",
+      "preferred_language": "Bengali",
+      "understood_languages": [
+        "Bengali",
+        "Hindi"
+      ],
+      "interests": [
+        "Budget deals",
+        "Haircare",
+        "Makeup"
+      ],
+      "monthly_discretionary_budget": 2779.86,
+      "price_sensitivity": 0.665,
+      "creator_trust": 0.755,
+      "ad_tolerance": 0.623,
+      "shopping_frequency": "Rare",
+      "product_preferences": [
+        "Skincare",
+        "Nutrition",
+        "Beauty"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.885,
+      "content_format_preferences": [
+        "Stories",
+        "Long-form video",
+        "Reels"
+      ]
+    },
+    {
+      "viewer_id": "V149",
+      "age": 20,
+      "state_or_region": "Central region, Madhya Pradesh",
+      "city_type": "Rural",
+      "preferred_language": "Gujarati",
+      "understood_languages": [
+        "Gujarati",
+        "English",
+        "Hindi"
+      ],
+      "interests": [
+        "Nutrition",
+        "Makeup",
+        "Personal care",
+        "Wellness",
+        "Skincare"
+      ],
+      "monthly_discretionary_budget": 3100.8,
+      "price_sensitivity": 0.619,
+      "creator_trust": 0.151,
+      "ad_tolerance": 0.788,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Skincare"
+      ],
+      "purchase_research_habit": "Medium",
+      "discount_responsiveness": 0.351,
+      "content_format_preferences": [
+        "Posts"
+      ]
+    },
+    {
+      "viewer_id": "V150",
+      "age": 23,
+      "state_or_region": "Kolkata, West Bengal",
+      "city_type": "Tier 1",
+      "preferred_language": "Hindi",
+      "understood_languages": [
+        "Hindi"
+      ],
+      "interests": [
+        "Skincare",
+        "Entertainment",
+        "Personal care",
+        "Shopping"
+      ],
+      "monthly_discretionary_budget": 7682.04,
+      "price_sensitivity": 0.713,
+      "creator_trust": 0.59,
+      "ad_tolerance": 0.352,
+      "shopping_frequency": "Monthly",
+      "product_preferences": [
+        "Personal care",
+        "Nutrition",
+        "Skincare"
+      ],
+      "purchase_research_habit": "High",
+      "discount_responsiveness": 0.442,
+      "content_format_preferences": [
+        "Long-form video",
+        "Reels",
+        "Short videos"
+      ]
+    }
+  ]
+}

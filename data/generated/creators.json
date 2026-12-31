@@ -1,0 +1,536 @@
+{
+  "metadata": {
+    "generation_timestamp": "2026-12-31T05:56:14.814407+00:00",
+    "random_seed": 42,
+    "creator_count": 15,
+    "viewer_count": 150,
+    "relationship_count": 2250,
+    "model_version": "phase-1-v1",
+    "assumption_labels": {
+      "distributions": "provisional",
+      "budgets": "provisional",
+      "affinity_weights": "assumed",
+      "representativeness": "not nationally representative"
+    },
+    "affinity_weights": {
+      "niche_relevance": 0.35,
+      "language_compatibility": 0.25,
+      "shared_interest_similarity": 0.25,
+      "format_compatibility": 0.15
+    }
+  },
+  "creators": [
+    {
+      "creator_id": "C001",
+      "niche": "Skincare",
+      "sub_niche": "Sun care",
+      "platform": "YouTube",
+      "follower_range": "Micro",
+      "content_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "primary_language": "Tamil",
+      "content_style": "Educational",
+      "content_formats": [
+        "Short videos",
+        "Long-form video",
+        "Reels"
+      ],
+      "sponsorship_frequency": "Regular",
+      "audience_age_range": [
+        19,
+        24
+      ],
+      "audience_location_type": "Tier 3",
+      "audience_interests": [
+        "Wellness",
+        "Skincare",
+        "Beauty"
+      ],
+      "credibility_score": 0.555,
+      "authenticity_score": 0.628,
+      "brand_category_fit": {
+        "Skincare": 0.978,
+        "General lifestyle": 0.556
+      }
+    },
+    {
+      "creator_id": "C002",
+      "niche": "Beauty",
+      "sub_niche": "Hair beauty",
+      "platform": "YouTube",
+      "follower_range": "Mid-tier",
+      "content_languages": [
+        "Tamil",
+        "Hinglish"
+      ],
+      "primary_language": "Tamil",
+      "content_style": "Vlog",
+      "content_formats": [
+        "Stories",
+        "Long-form video"
+      ],
+      "sponsorship_frequency": "Regular",
+      "audience_age_range": [
+        18,
+        25
+      ],
+      "audience_location_type": "Tier 3",
+      "audience_interests": [
+        "Beauty",
+        "Skincare",
+        "Fashion"
+      ],
+      "credibility_score": 0.651,
+      "authenticity_score": 0.532,
+      "brand_category_fit": {
+        "Beauty": 0.97,
+        "General lifestyle": 0.512
+      }
+    },
+    {
+      "creator_id": "C003",
+      "niche": "Skincare",
+      "sub_niche": "Sun care",
+      "platform": "Instagram",
+      "follower_range": "Nano",
+      "content_languages": [
+        "English",
+        "Marathi"
+      ],
+      "primary_language": "English",
+      "content_style": "Vlog",
+      "content_formats": [
+        "Stories",
+        "Short videos",
+        "Posts"
+      ],
+      "sponsorship_frequency": "Rare",
+      "audience_age_range": [
+        20,
+        24
+      ],
+      "audience_location_type": "Tier 2",
+      "audience_interests": [
+        "Personal care",
+        "Wellness",
+        "Beauty",
+        "Skincare"
+      ],
+      "credibility_score": 0.949,
+      "authenticity_score": 0.566,
+      "brand_category_fit": {
+        "Skincare": 0.823,
+        "General lifestyle": 0.616
+      }
+    },
+    {
+      "creator_id": "C004",
+      "niche": "Skincare",
+      "sub_niche": "Acne care",
+      "platform": "Instagram",
+      "follower_range": "Micro",
+      "content_languages": [
+        "Hindi"
+      ],
+      "primary_language": "Hindi",
+      "content_style": "Routine",
+      "content_formats": [
+        "Stories",
+        "Reels",
+        "Short videos"
+      ],
+      "sponsorship_frequency": "Occasional",
+      "audience_age_range": [
+        20,
+        24
+      ],
+      "audience_location_type": "Tier 3",
+      "audience_interests": [
+        "Skincare",
+        "Wellness",
+        "Personal care",
+        "Beauty"
+      ],
+      "credibility_score": 0.506,
+      "authenticity_score": 0.709,
+      "brand_category_fit": {
+        "Skincare": 0.809,
+        "General lifestyle": 0.725
+      }
+    },
+    {
+      "creator_id": "C005",
+      "niche": "Personal care",
+      "sub_niche": "Body care",
+      "platform": "YouTube",
+      "follower_range": "Micro",
+      "content_languages": [
+        "Gujarati"
+      ],
+      "primary_language": "Gujarati",
+      "content_style": "Entertainment",
+      "content_formats": [
+        "Reels",
+        "Long-form video",
+        "Stories"
+      ],
+      "sponsorship_frequency": "Occasional",
+      "audience_age_range": [
+        18,
+        24
+      ],
+      "audience_location_type": "Tier 3",
+      "audience_interests": [
+        "Personal care",
+        "Wellness"
+      ],
+      "credibility_score": 0.694,
+      "authenticity_score": 0.554,
+      "brand_category_fit": {
+        "Personal care": 0.777,
+        "General lifestyle": 0.742
+      }
+    },
+    {
+      "creator_id": "C006",
+      "niche": "Lifestyle",
+      "sub_niche": "Budget shopping",
+      "platform": "Instagram",
+      "follower_range": "Micro",
+      "content_languages": [
+        "English"
+      ],
+      "primary_language": "English",
+      "content_style": "Educational",
+      "content_formats": [
+        "Reels",
+        "Posts",
+        "Long-form video"
+      ],
+      "sponsorship_frequency": "Occasional",
+      "audience_age_range": [
+        20,
+        23
+      ],
+      "audience_location_type": "Mixed",
+      "audience_interests": [
+        "Entertainment",
+        "Travel",
+        "Wellness"
+      ],
+      "credibility_score": 0.886,
+      "authenticity_score": 0.703,
+      "brand_category_fit": {
+        "Lifestyle": 0.724,
+        "General lifestyle": 0.497
+      }
+    },
+    {
+      "creator_id": "C007",
+      "niche": "Beauty",
+      "sub_niche": "Minimal makeup",
+      "platform": "YouTube",
+      "follower_range": "Micro",
+      "content_languages": [
+        "Bengali",
+        "Bhojpuri"
+      ],
+      "primary_language": "Bengali",
+      "content_style": "Entertainment",
+      "content_formats": [
+        "Long-form video",
+        "Stories",
+        "Posts"
+      ],
+      "sponsorship_frequency": "Occasional",
+      "audience_age_range": [
+        18,
+        23
+      ],
+      "audience_location_type": "Mixed",
+      "audience_interests": [
+        "Beauty",
+        "Fashion",
+        "Skincare"
+      ],
+      "credibility_score": 0.56,
+      "authenticity_score": 0.534,
+      "brand_category_fit": {
+        "Beauty": 0.871,
+        "General lifestyle": 0.326
+      }
+    },
+    {
+      "creator_id": "C008",
+      "niche": "Skincare",
+      "sub_niche": "Acne care",
+      "platform": "Instagram",
+      "follower_range": "Nano",
+      "content_languages": [
+        "Kannada"
+      ],
+      "primary_language": "Kannada",
+      "content_style": "Vlog",
+      "content_formats": [
+        "Short videos",
+        "Long-form video",
+        "Stories"
+      ],
+      "sponsorship_frequency": "Occasional",
+      "audience_age_range": [
+        18,
+        25
+      ],
+      "audience_location_type": "Tier 2",
+      "audience_interests": [
+        "Personal care",
+        "Skincare",
+        "Beauty",
+        "Wellness"
+      ],
+      "credibility_score": 0.497,
+      "authenticity_score": 0.816,
+      "brand_category_fit": {
+        "Skincare": 0.774,
+        "General lifestyle": 0.426
+      }
+    },
+    {
+      "creator_id": "C009",
+      "niche": "Beauty",
+      "sub_niche": "Makeup",
+      "platform": "Instagram",
+      "follower_range": "Micro",
+      "content_languages": [
+        "Telugu",
+        "English",
+        "Hindi"
+      ],
+      "primary_language": "Telugu",
+      "content_style": "Entertainment",
+      "content_formats": [
+        "Long-form video",
+        "Reels"
+      ],
+      "sponsorship_frequency": "Rare",
+      "audience_age_range": [
+        20,
+        24
+      ],
+      "audience_location_type": "Tier 3",
+      "audience_interests": [
+        "Skincare",
+        "Beauty"
+      ],
+      "credibility_score": 0.681,
+      "authenticity_score": 0.92,
+      "brand_category_fit": {
+        "Beauty": 0.676,
+        "General lifestyle": 0.644
+      }
+    },
+    {
+      "creator_id": "C010",
+      "niche": "Lifestyle",
+      "sub_niche": "Student lifestyle",
+      "platform": "YouTube",
+      "follower_range": "Nano",
+      "content_languages": [
+        "Hindi",
+        "Malayalam"
+      ],
+      "primary_language": "Hindi",
+      "content_style": "Routine",
+      "content_formats": [
+        "Short videos"
+      ],
+      "sponsorship_frequency": "Rare",
+      "audience_age_range": [
+        19,
+        23
+      ],
+      "audience_location_type": "Tier 3",
+      "audience_interests": [
+        "Fashion",
+        "Travel",
+        "Entertainment",
+        "Wellness",
+        "Shopping"
+      ],
+      "credibility_score": 0.913,
+      "authenticity_score": 0.877,
+      "brand_category_fit": {
+        "Lifestyle": 0.75,
+        "General lifestyle": 0.583
+      }
+    },
+    {
+      "creator_id": "C011",
+      "niche": "Beauty",
+      "sub_niche": "Hair beauty",
+      "platform": "Instagram",
+      "follower_range": "Macro",
+      "content_languages": [
+        "Telugu",
+        "Hinglish"
+      ],
+      "primary_language": "Telugu",
+      "content_style": "Educational",
+      "content_formats": [
+        "Long-form video"
+      ],
+      "sponsorship_frequency": "Rare",
+      "audience_age_range": [
+        20,
+        25
+      ],
+      "audience_location_type": "Tier 1",
+      "audience_interests": [
+        "Beauty",
+        "Fashion",
+        "Makeup",
+        "Skincare"
+      ],
+      "credibility_score": 0.742,
+      "authenticity_score": 0.741,
+      "brand_category_fit": {
+        "Beauty": 0.948,
+        "General lifestyle": 0.287
+      }
+    },
+    {
+      "creator_id": "C012",
+      "niche": "Lifestyle",
+      "sub_niche": "Student lifestyle",
+      "platform": "Instagram",
+      "follower_range": "Nano",
+      "content_languages": [
+        "Hindi"
+      ],
+      "primary_language": "Hindi",
+      "content_style": "Entertainment",
+      "content_formats": [
+        "Posts"
+      ],
+      "sponsorship_frequency": "Rare",
+      "audience_age_range": [
+        19,
+        23
+      ],
+      "audience_location_type": "Tier 1",
+      "audience_interests": [
+        "Wellness",
+        "Fashion",
+        "Shopping"
+      ],
+      "credibility_score": 0.66,
+      "authenticity_score": 0.78,
+      "brand_category_fit": {
+        "Lifestyle": 0.833,
+        "General lifestyle": 0.714
+      }
+    },
+    {
+      "creator_id": "C013",
+      "niche": "Personal care",
+      "sub_niche": "Oral care",
+      "platform": "Instagram",
+      "follower_range": "Micro",
+      "content_languages": [
+        "Telugu",
+        "Tamil"
+      ],
+      "primary_language": "Telugu",
+      "content_style": "Review",
+      "content_formats": [
+        "Stories",
+        "Short videos"
+      ],
+      "sponsorship_frequency": "Occasional",
+      "audience_age_range": [
+        19,
+        24
+      ],
+      "audience_location_type": "Mixed",
+      "audience_interests": [
+        "Personal care",
+        "Haircare"
+      ],
+      "credibility_score": 0.949,
+      "authenticity_score": 0.978,
+      "brand_category_fit": {
+        "Personal care": 0.676,
+        "General lifestyle": 0.317
+      }
+    },
+    {
+      "creator_id": "C014",
+      "niche": "Skincare",
+      "sub_niche": "Sun care",
+      "platform": "Instagram",
+      "follower_range": "Mid-tier",
+      "content_languages": [
+        "Hindi",
+        "English"
+      ],
+      "primary_language": "Hindi",
+      "content_style": "Routine",
+      "content_formats": [
+        "Long-form video"
+      ],
+      "sponsorship_frequency": "Rare",
+      "audience_age_range": [
+        20,
+        25
+      ],
+      "audience_location_type": "Tier 1",
+      "audience_interests": [
+        "Skincare",
+        "Wellness",
+        "Beauty"
+      ],
+      "credibility_score": 0.919,
+      "authenticity_score": 0.564,
+      "brand_category_fit": {
+        "Skincare": 0.69,
+        "General lifestyle": 0.259
+      }
+    },
+    {
+      "creator_id": "C015",
+      "niche": "Personal care",
+      "sub_niche": "Hygiene",
+      "platform": "YouTube",
+      "follower_range": "Mid-tier",
+      "content_languages": [
+        "Hindi",
+        "Gujarati"
+      ],
+      "primary_language": "Hindi",
+      "content_style": "Review",
+      "content_formats": [
+        "Long-form video"
+      ],
+      "sponsorship_frequency": "Rare",
+      "audience_age_range": [
+        20,
+        24
+      ],
+      "audience_location_type": "Tier 3",
+      "audience_interests": [
+        "Personal care",
+        "Budget deals",
+        "Haircare"
+      ],
+      "credibility_score": 0.472,
+      "authenticity_score": 0.66,
+      "brand_category_fit": {
+        "Personal care": 0.696,
+        "General lifestyle": 0.739
+      }
+    }
+  ]
+}

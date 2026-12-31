@@ -1,6 +1,6 @@
-# TrendSpell — Phase 1
+# Trendspell — Phase 1
 
-TrendSpell Phase 1 generates a reproducible synthetic population of Indian lifestyle,
+Trendspell Phase 1 generates a reproducible synthetic population of Indian lifestyle,
 beauty, skincare, and personal-care creators and 18–25-year-old viewers.
 
 This is an engineering prototype, not a nationally representative dataset.

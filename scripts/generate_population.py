@@ -20,7 +20,7 @@ from trendspell.validation.population_validator import (
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Generate a synthetic TrendSpell Phase 1 population."
+        description="Generate a synthetic Trendspell Phase 1 population."
     )
     parser.add_argument("--creators", type=int, default=15, help="number of creators")
     parser.add_argument("--viewers", type=int, default=150, help="number of viewers")
@@ -57,7 +57,7 @@ def main() -> int:
     creator_summary = summary["summary"]["creator_statistics"]
     affinity_summary = summary["summary"]["affinity_statistics"]
 
-    print("TrendSpell Phase 1 population generated")
+    print("Trendspell Phase 1 population generated")
     print(f"  Creators: {len(population.creators)}")
     print(f"  Viewers: {len(population.viewers)}")
     print(f"  Affinity relationships: {len(population.relationships)}")

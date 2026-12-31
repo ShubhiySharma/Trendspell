@@ -1,4 +1,4 @@
-"""TrendSpell synthetic population package."""
+"""Trendspell synthetic population package."""
 
 from .models import AffinityRelationship, Creator, Population, Viewer
 

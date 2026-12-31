@@ -1,8 +1,9 @@
 from collections import Counter
-from math import isfinite
+from math import isfinite, isclose
 
-from ..models.population import AffinityRelationship, Population
+from ..models.population import Population
 from ..population.affinity import validate_affinity_weights
+from ..population.distributions import AFFINITY_WEIGHTS
 
 
 class PopulationValidationError(ValueError):
@@ -14,6 +15,7 @@ def validate_population(
     expected_creators: int | None = None,
     expected_viewers: int | None = None,
     affinity_weights: dict[str, float] | None = None,
+    require_full_pairs: bool = True,
 ) -> list[str]:
     errors: list[str] = []
     if expected_creators is not None and len(population.creators) != expected_creators:
@@ -51,21 +53,60 @@ def validate_population(
         if key in relationship_keys:
             errors.append(f"duplicate relationship {key}")
         relationship_keys.add(key)
-        for score in (
+        component_scores = (
             relationship.niche_relevance,
             relationship.language_compatibility,
             relationship.shared_interest_similarity,
             relationship.format_compatibility,
-            relationship.affinity_score,
-        ):
+        )
+        for score in (*component_scores, relationship.affinity_score):
             if not isfinite(score) or not 0 <= score <= 1:
                 errors.append(f"relationship {key} has invalid affinity score")
 
-    if affinity_weights is not None:
-        try:
-            validate_affinity_weights(affinity_weights)
-        except ValueError as exc:
-            errors.append(str(exc))
+    selected_weights = AFFINITY_WEIGHTS if affinity_weights is None else affinity_weights
+    try:
+        validate_affinity_weights(selected_weights)
+    except ValueError as exc:
+        errors.append(str(exc))
+    else:
+        for relationship in population.relationships:
+            expected_affinity = (
+                selected_weights["niche_relevance"] * relationship.niche_relevance
+                + selected_weights["language_compatibility"] * relationship.language_compatibility
+                + selected_weights["shared_interest_similarity"] * relationship.shared_interest_similarity
+                + selected_weights["format_compatibility"] * relationship.format_compatibility
+            )
+            if not isclose(
+                relationship.affinity_score,
+                expected_affinity,
+                rel_tol=1e-9,
+                abs_tol=1e-6,
+            ):
+                errors.append(
+                    f"relationship {(relationship.creator_id, relationship.viewer_id)} "
+                    f"affinity score {relationship.affinity_score} does not match "
+                    f"weighted components {expected_affinity}"
+                )
+
+    if require_full_pairs:
+        expected_relationship_count = len(population.creators) * len(population.viewers)
+        if len(population.relationships) != expected_relationship_count:
+            errors.append(
+                f"expected {expected_relationship_count} relationships for full-pair generation, "
+                f"got {len(population.relationships)}"
+            )
+
+        expected_keys = {
+            (creator_id, viewer_id)
+            for creator_id in creator_ids
+            for viewer_id in viewer_ids
+        }
+        missing_keys = expected_keys - relationship_keys
+        extra_keys = relationship_keys - expected_keys
+        for key in sorted(missing_keys):
+            errors.append(f"missing creator-viewer relationship {key}")
+        for key in sorted(extra_keys):
+            errors.append(f"unexpected creator-viewer relationship {key}")
 
     if errors:
         raise PopulationValidationError("; ".join(errors))

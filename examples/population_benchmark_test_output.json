@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "report_type": "synthetic_population_benchmark_comparison",
+  "status": "complete",
+  "benchmark": {
+    "benchmark_id": "demo_synthetic_reference_v1",
+    "source_id": "synthetic_test_fixture",
+    "source_name": "Synthetic benchmark fixture (not a real dataset)",
+    "source_verification_status": "verified",
+    "dataset_year": "not applicable",
+    "geographic_scope": "not applicable; generated fixture only",
+    "population_definition_id": "trendspell.phase1.synthetic_viewers.age_18_25.v1",
+    "population_definition": "Synthetic software fixture aligned to the declared Phase 1 viewer age range; this is not a real Indian population sample.",
+    "evidence_class": "synthetic_test_fixture"
+  },
+  "synthetic_population": {
+    "population_definition_id": "trendspell.phase1.synthetic_viewers.age_18_25.v1",
+    "population_definition": "Trendspell Phase 1 synthetic Viewer records, age 18–25; not a national probability sample.",
+    "artifact_model_version": "phase-1-v1",
+    "artifact_random_seed": 42,
+    "viewer_count": 150
+  },
+  "comparisons": [
+    {
+      "dimension_id": "age_18_21_vs_22_25",
+      "label": "Illustrative viewer age groups",
+      "status": "supported",
+      "population_field": "age",
+      "denominators": {
+        "synthetic": {
+          "value": 150,
+          "unit": "synthetic viewer records",
+          "excluded_missing_count": 0
+        },
+        "reference": {
+          "label": "fixture persons in declared 18–25 comparison group",
+          "value": 100.0,
+          "unit": "synthetic fixture persons"
+        },
+        "reference_excluded_missing_count": 0.0
+      },
+      "categories": [
+        {
+          "category": "18-21",
+          "synthetic_count": 75,
+          "synthetic_denominator": 150,
+          "synthetic_percent": 50.0,
+          "reference_count": 45.0,
+          "reference_denominator": 100.0,
+          "reference_percent": 45.0,
+          "difference_percentage_points": 5.0,
+          "absolute_difference_percentage_points": 5.0,
+          "relative_difference_percent": 11.11111111111111,
+          "relative_difference_status": "defined"
+        },
+        {
+          "category": "22-25",
+          "synthetic_count": 75,
+          "synthetic_denominator": 150,
+          "synthetic_percent": 50.0,
+          "reference_count": 55.0,
+          "reference_denominator": 100.0,
+          "reference_percent": 55.00000000000001,
+          "difference_percentage_points": -5.000000000000007,
+          "absolute_difference_percentage_points": 5.000000000000007,
+          "relative_difference_percent": -9.090909090909102,
+          "relative_difference_status": "defined"
+        }
+      ],
+      "category_coverage": {
+        "missing_in_synthetic": [],
+        "missing_in_reference": []
+      },
+      "provenance": {
+        "source_variable": "fixture_age",
+        "variable_mapping": {
+          "18": "18-21",
+          "19": "18-21",
+          "20": "18-21",
+          "21": "18-21",
+          "22": "22-25",
+          "23": "22-25",
+          "24": "22-25",
+          "25": "22-25"
+        },
+        "transformation": "Map integer ages 18–21 and 22–25 into two illustrative bins.",
+        "missing_data_treatment": "exclude",
+        "assumptions": [
+          "Fixture values are invented for software demonstration only.",
+          "They are not Indian population statistics."
+        ]
+      }
+    },
+    {
+      "dimension_id": "phase1_city_type",
+      "label": "Illustrative existing Phase 1 city type categories",
+      "status": "supported",
+      "population_field": "city_type",
+      "denominators": {
+        "synthetic": {
+          "value": 150,
+          "unit": "synthetic viewer records",
+          "excluded_missing_count": 0
+        },
+        "reference": {
+          "label": "fixture persons with a mapped Phase 1 city type",
+          "value": 100.0,
+          "unit": "synthetic fixture persons"
+        },
+        "reference_excluded_missing_count": 0.0
+      },
+      "categories": [
+        {
+          "category": "Rural",
+          "synthetic_count": 23,
+          "synthetic_denominator": 150,
+          "synthetic_percent": 15.333333333333332,
+          "reference_count": 25.0,
+          "reference_denominator": 100.0,
+          "reference_percent": 25.0,
+          "difference_percentage_points": -9.666666666666668,
+          "absolute_difference_percentage_points": 9.666666666666668,
+          "relative_difference_percent": -38.66666666666667,
+          "relative_difference_status": "defined"
+        },
+        {
+          "category": "Tier 1",
+          "synthetic_count": 45,
+          "synthetic_denominator": 150,
+          "synthetic_percent": 30.0,
+          "reference_count": 25.0,
+          "reference_denominator": 100.0,
+          "reference_percent": 25.0,
+          "difference_percentage_points": 5.0,
+          "absolute_difference_percentage_points": 5.0,
+          "relative_difference_percent": 20.0,
+          "relative_difference_status": "defined"
+        },
+        {
+          "category": "Tier 2",
+          "synthetic_count": 45,
+          "synthetic_denominator": 150,
+          "synthetic_percent": 30.0,
+          "reference_count": 25.0,
+          "reference_denominator": 100.0,
+          "reference_percent": 25.0,
+          "difference_percentage_points": 5.0,
+          "absolute_difference_percentage_points": 5.0,
+          "relative_difference_percent": 20.0,
+          "relative_difference_status": "defined"
+        },
+        {
+          "category": "Tier 3",
+          "synthetic_count": 37,
+          "synthetic_denominator": 150,
+          "synthetic_percent": 24.666666666666668,
+          "reference_count": 25.0,
+          "reference_denominator": 100.0,
+          "reference_percent": 25.0,
+          "difference_percentage_points": -0.33333333333333215,
+          "absolute_difference_percentage_points": 0.33333333333333215,
+          "relative_difference_percent": -1.3333333333333286,
+          "relative_difference_status": "defined"
+        }
+      ],
+      "category_coverage": {
+        "missing_in_synthetic": [],
+        "missing_in_reference": []
+      },
+      "provenance": {
+        "source_variable": "fixture_city_type",
+        "variable_mapping": {
+          "Tier 1": "Tier 1",
+          "Tier 2": "Tier 2",
+          "Tier 3": "Tier 3",
+          "Rural": "Rural"
+        },
+        "transformation": "Use Phase 1 city_type labels as-is; no Census or survey geography equivalence is asserted.",
+        "missing_data_treatment": "exclude",
+        "assumptions": [
+          "The category labels are software fixture values, not sourced geographic estimates."
+        ]
+      }
+    }
+  ],
+  "interpretation": "Descriptive distribution comparison only; no automatic recalibration or representativeness claim."
+}

@@ -1,0 +1,27 @@
+{
+  "behavioural_stages": [
+    "attention",
+    "consideration",
+    "engagement",
+    "baseline-intention",
+    "attributed-intention"
+  ],
+  "effective_replicate_key_format": "{master_seed}:{replicate_id}",
+  "experiment_id": "skincare-content-strategy-v1",
+  "key_fields": [
+    "experiment_id",
+    "replicate_id",
+    "viewer_id",
+    "behavioural_stage",
+    "policy_version"
+  ],
+  "master_seed": 20261231,
+  "policy_version": "crn-v1",
+  "replicate_count": 20,
+  "treatment_sensitive_fields_excluded": [
+    "variant_id",
+    "creator_id",
+    "content_id",
+    "product_id"
+  ]
+}

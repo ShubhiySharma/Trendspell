@@ -1,0 +1,567 @@
+{
+  "instrument_id": "trendspell_phase_4_audience_cognitive_player_draft",
+  "version": "0.3-draft",
+  "status": "english_cognitive_test_draft_not_approved_for_recruitment",
+  "authority": "This JSON is authoritative for item identifiers, exact prompts, response labels, order, stage, required status, branch, and scoring. baseline_questionnaire.md is its human-readable rendering. Run node scripts/check_phase4_instrument_consistency.mjs after either file changes.",
+  "language_source": "en",
+  "translations": [],
+  "administration_order": [
+    "consent",
+    "SCR01",
+    "SCR02",
+    "SCR03",
+    "SCR04",
+    "BASE01",
+    "SCR05",
+    "BASE02",
+    "common_product_card",
+    "BASE26",
+    "BASE27",
+    "randomize_one_of_four_arms",
+    "assigned_interval",
+    "POST12_event_screen",
+    "POST10",
+    "POST11",
+    "POST19",
+    "POST02",
+    "POST03",
+    "POST04",
+    "POST05",
+    "POST06",
+    "POST07",
+    "POST08",
+    "POST09",
+    "POST13",
+    "POST01",
+    "END01"
+  ],
+  "randomization": {
+    "unit": "participant",
+    "timing": "after BASE26 and BASE27",
+    "arms": [
+      "neutral_control",
+      "educational",
+      "story_form",
+      "promotional"
+    ],
+    "allocation": "1:1:1:1 in permuted blocks; block algorithm and any stratification require final protocol approval",
+    "control": "same product card, research notice, interval duration, player and action screen; no creator message content",
+    "treatment_interpretation": "randomized assignment contrasts apply to these exact fixed script packages, not general content styles"
+  },
+  "construct_terminology": {
+    "baseline_stated_purchase_likelihood": "BASE26 self-report, integer 0..100; not a probability of actual purchase",
+    "phase2_q0": "external Phase 2 scenario input in [0,1]; never automatically populated from BASE26",
+    "post_exposure_purchase_intention": "POST11 self-report, integer 0..100; not actual purchase",
+    "phase2_q_delta": "simulated conditional transition probability; not an individual causal effect or observed questionnaire label",
+    "actual_purchase": "not measured by this instrument"
+  },
+  "missing_codes": [
+    "prefer_not_to_answer",
+    "not_enough_information",
+    "not_presented",
+    "technical_failure",
+    "blank_nonresponse",
+    "invalid_record"
+  ],
+  "items": [
+    {
+      "id": "SCR01",
+      "stage": "screen",
+      "type": "single_choice",
+      "prompt": "Are you 18 to 25 years old, inclusive?",
+      "options": [
+        "Yes",
+        "No",
+        "Prefer not to answer"
+      ],
+      "required": true,
+      "branch": "include only Yes; otherwise exit before assignment",
+      "scoring": "eligibility only"
+    },
+    {
+      "id": "SCR02",
+      "stage": "screen",
+      "type": "single_choice",
+      "prompt": "Do you currently live in India?",
+      "options": [
+        "Yes",
+        "No",
+        "Prefer not to answer"
+      ],
+      "required": true,
+      "branch": "include only Yes; otherwise exit before assignment",
+      "scoring": "eligibility only"
+    },
+    {
+      "id": "SCR03",
+      "stage": "screen",
+      "type": "multi_choice",
+      "prompt": "In the past 30 days, have you used Instagram or YouTube?",
+      "options": [
+        "Instagram",
+        "YouTube",
+        "Neither",
+        "Prefer not to answer"
+      ],
+      "required": true,
+      "exclusive_options": [
+        "Neither",
+        "Prefer not to answer"
+      ],
+      "branch": "include if Instagram or YouTube selected; otherwise exit before assignment",
+      "scoring": "eligibility only"
+    },
+    {
+      "id": "SCR04",
+      "stage": "screen",
+      "type": "single_choice",
+      "prompt": "In the past 90 days, have you watched, read, or listened to content from a creator about beauty, skincare, or personal-care products?",
+      "options": [
+        "Yes",
+        "No",
+        "Not sure",
+        "Prefer not to answer"
+      ],
+      "required": true,
+      "branch": "proposed inclusion is Yes; confirm in cognitive interviews",
+      "scoring": "eligibility only"
+    },
+    {
+      "id": "BASE01",
+      "stage": "pre_assignment_language",
+      "type": "single_choice",
+      "prompt": "Which language do you prefer for this study?",
+      "options": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Other (specify)",
+        "No preference"
+      ],
+      "required": true,
+      "scoring": "language selection/description; not an outcome"
+    },
+    {
+      "id": "SCR05",
+      "stage": "screen_after_BASE01",
+      "type": "single_choice",
+      "prompt": "Do you understand the selected study language well enough to read these questions and understand the study content?",
+      "options": [
+        "Yes",
+        "No",
+        "Not sure"
+      ],
+      "required": true,
+      "branch": "include Yes only; ask after BASE01 and before assignment",
+      "scoring": "self-reported eligibility; not proof of equivalence"
+    },
+    {
+      "id": "BASE02",
+      "stage": "pre_assignment_language",
+      "type": "multi_choice",
+      "prompt": "Which of these languages can you comfortably understand in creator content and study text?",
+      "options": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Other (specify)",
+        "None of these"
+      ],
+      "required": true,
+      "exclusive_options": [
+        "None of these"
+      ],
+      "scoring": "language context; not proof of measurement equivalence"
+    },
+    {
+      "id": "BASE26",
+      "stage": "pre_assignment_baseline",
+      "type": "integer_slider",
+      "range": {
+        "minimum": 0,
+        "maximum": 100,
+        "step": 1
+      },
+      "prompt": "Before random assignment, how likely are you to buy the displayed item within the next 30 days, if it were available at the price shown?",
+      "anchors": {
+        "0": "No chance",
+        "100": "Certain"
+      },
+      "nonresponse_options": [
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "response_display": "integer 0–100 (step 1), where 0 = No chance and 100 = Certain; Not enough information; Prefer not to answer",
+      "required": false,
+      "scoring": "retain raw integer 0..100; descriptive baseline stated purchase likelihood; no automatic q0 mapping"
+    },
+    {
+      "id": "BASE27",
+      "stage": "pre_assignment_baseline",
+      "type": "ordinal_single_choice",
+      "prompt": "Before random assignment, how much would you consider the displayed item for your own use?",
+      "options": [
+        "1 Not at all",
+        "2 A little",
+        "3 Somewhat",
+        "4 Quite a lot",
+        "5 A great deal",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "scoring": {
+        "ordered_categories": [
+          "1 Not at all",
+          "2 A little",
+          "3 Somewhat",
+          "4 Quite a lot",
+          "5 A great deal"
+        ],
+        "separate_states": [
+          "Not enough information",
+          "Prefer not to answer"
+        ],
+        "no_composite": true
+      }
+    },
+    {
+      "id": "POST12",
+      "stage": "action_event",
+      "type": "event_derived_binary",
+      "prompt": "Any qualifying action (event-derived; not a participant question).",
+      "response_display": "Boolean derived from the common action screen; 1 = open-information or save-to-study-list activation logged; 0 = functioning opportunity shown and continue-without-action selected; not_presented, technical_failure, or invalid_record otherwise",
+      "required": false,
+      "scoring": "derive from raw event records only; preserve open and save separately"
+    },
+    {
+      "id": "POST10",
+      "stage": "post_primary_outcome",
+      "type": "consideration_response_state",
+      "prompt": "After the assigned content or neutral interval, how much would you consider the displayed item for your own use?",
+      "options": [
+        "1 Not at all",
+        "2 A little",
+        "3 Somewhat",
+        "4 Quite a lot",
+        "5 A great deal",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "scoring": {
+        "ordered_categories": [
+          "1 Not at all",
+          "2 A little",
+          "3 Somewhat",
+          "4 Quite a lot",
+          "5 A great deal"
+        ],
+        "separate_states": [
+          "Not enough information",
+          "Prefer not to answer",
+          "blank_nonresponse",
+          "not_presented",
+          "technical_failure"
+        ],
+        "primary_response_distribution_includes": "1..5 plus Not enough information",
+        "primary_contrast": "each content package versus neutral control; three planned contrasts with Holm family-wise adjustment",
+        "primary_model": "multinomial logistic model for the six observed response states (five ordered ratings plus Not enough information), adjusted for BASE27 response state and approved randomization blocks; report marginal category-probability contrasts",
+        "missingness": "Prefer not to answer, blank, not presented, and technical/invalid records remain distinct missing states and are reported by arm. Main-study primary estimate uses multiple imputation under a prespecified MAR assumption with assigned arm, BASE27, BASE26, approved randomization blocks/language, and prespecified response-availability predictors. Conduct a pattern-mixture/tipping-point sensitivity analysis shifting missing POST10 states toward lower and higher consideration; statistician approval and preregistration are required. Complete-case results are sensitivity/descriptive only and are not labeled all-randomized ITT without assumptions.",
+        "secondary_ordinal_analysis": "proportional-odds model among 1..5 ratings only, explicitly conditional on not selecting Not enough information; assess proportional-odds assumption and use a prespecified partial-proportional-odds or category-probability alternative"
+      }
+    },
+    {
+      "id": "POST11",
+      "stage": "post_secondary_outcome",
+      "type": "integer_slider",
+      "range": {
+        "minimum": 0,
+        "maximum": 100,
+        "step": 1
+      },
+      "prompt": "At this point, how likely are you to buy the displayed item within the next 30 days, if it were available at the price shown?",
+      "anchors": {
+        "0": "No chance",
+        "100": "Certain"
+      },
+      "nonresponse_options": [
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "response_display": "integer 0–100 (step 1), where 0 = No chance and 100 = Certain; Not enough information; Prefer not to answer",
+      "required": false,
+      "scoring": "retain raw integer 0..100; post-exposure stated purchase intention; not actual purchase or individual q_delta"
+    },
+    {
+      "id": "POST19",
+      "stage": "post_secondary_outcome",
+      "type": "ordinal_single_choice",
+      "prompt": "At the displayed price, how affordable does the item seem to you now?",
+      "options": [
+        "1 Not at all affordable",
+        "2 Slightly affordable",
+        "3 Moderately affordable",
+        "4 Very affordable",
+        "5 Completely affordable",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "scoring": "retain ordinal response; separate Not enough information and Prefer not; not Phase 2 q_F"
+    },
+    {
+      "id": "POST02",
+      "stage": "post_content_only",
+      "type": "ordinal_single_choice",
+      "prompt": "This content was relevant to my skincare needs.",
+      "options": [
+        "1 Strongly disagree",
+        "2 Disagree",
+        "3 Neither agree nor disagree",
+        "4 Agree",
+        "5 Strongly agree",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "content arms only; control = not_presented",
+      "scoring": "ordinal perceived relevance; no composite"
+    },
+    {
+      "id": "POST03",
+      "stage": "post_content_only",
+      "type": "ordinal_single_choice",
+      "prompt": "This content gave me information I could use.",
+      "options": [
+        "1 Strongly disagree",
+        "2 Disagree",
+        "3 Neither agree nor disagree",
+        "4 Agree",
+        "5 Strongly agree",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "content arms only; control = not_presented",
+      "scoring": "ordinal perceived usefulness; separate from relevance"
+    },
+    {
+      "id": "POST04",
+      "stage": "post_content_only",
+      "type": "ordinal_single_choice",
+      "prompt": "This content matched what I was looking for.",
+      "options": [
+        "1 Strongly disagree",
+        "2 Disagree",
+        "3 Neither agree nor disagree",
+        "4 Agree",
+        "5 Strongly agree",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "content arms only; control = not_presented",
+      "scoring": "ordinal perceived match; no composite"
+    },
+    {
+      "id": "POST05",
+      "stage": "post_content_only",
+      "type": "ordinal_single_choice",
+      "prompt": "The creator seemed knowledgeable about the topic.",
+      "options": [
+        "1 Strongly disagree",
+        "2 Disagree",
+        "3 Neither agree nor disagree",
+        "4 Agree",
+        "5 Strongly agree",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "content arms only; control = not_presented",
+      "scoring": "ordinal perceived expertise; not Ohanian scale"
+    },
+    {
+      "id": "POST06",
+      "stage": "post_content_only",
+      "type": "ordinal_single_choice",
+      "prompt": "The creator seemed sincere in this content.",
+      "options": [
+        "1 Strongly disagree",
+        "2 Disagree",
+        "3 Neither agree nor disagree",
+        "4 Agree",
+        "5 Strongly agree",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "content arms only; control = not_presented",
+      "scoring": "ordinal perceived sincerity; not a validated or comprehensive trustworthiness measure"
+    },
+    {
+      "id": "POST07",
+      "stage": "post_content_only",
+      "type": "ordinal_single_choice",
+      "prompt": "The message in this content seemed believable.",
+      "options": [
+        "1 Strongly disagree",
+        "2 Disagree",
+        "3 Neither agree nor disagree",
+        "4 Agree",
+        "5 Strongly agree",
+        "Not enough information",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "content arms only; control = not_presented",
+      "scoring": "ordinal perceived message believability"
+    },
+    {
+      "id": "POST08",
+      "stage": "post_notice_all_arms",
+      "type": "single_choice",
+      "prompt": "Did you notice the research-prototype notice shown during the assigned interval?",
+      "options": [
+        "Yes",
+        "No",
+        "Not sure",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "notice is shown identically in every arm",
+      "scoring": "research-notice recognition only; not sponsorship disclosure"
+    },
+    {
+      "id": "POST09",
+      "stage": "post_notice_all_arms",
+      "type": "single_choice",
+      "prompt": "How clear was the research-prototype notice?",
+      "options": [
+        "1 Not at all clear",
+        "2 Slightly clear",
+        "3 Moderately clear",
+        "4 Very clear",
+        "5 Completely clear",
+        "I did not notice it",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "notice is shown identically in every arm",
+      "scoring": "1..5 clarity; I did not notice it is a separate state"
+    },
+    {
+      "id": "POST13",
+      "stage": "post_manipulation_check",
+      "type": "single_choice",
+      "prompt": "Which condition do you think you were assigned to?",
+      "options": [
+        "Neutral control",
+        "Educational",
+        "First-person story",
+        "Promotional",
+        "Not sure",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "scoring": "assignment recall check; not construct validation"
+    },
+    {
+      "id": "POST01",
+      "stage": "post_diagnostic_last",
+      "type": "single_choice",
+      "prompt": "How much attention did you feel you gave the content?",
+      "options": [
+        "1 None",
+        "2 A little",
+        "3 Some",
+        "4 A lot",
+        "5 My full attention",
+        "Cannot say",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "branch": "content arms only; control = not_presented",
+      "scoring": "ordinal self-report diagnostic; not QVE or cognitive attention"
+    },
+    {
+      "id": "END01",
+      "stage": "end_of_survey",
+      "type": "single_choice",
+      "prompt": "Which age band are you in?",
+      "options": [
+        "18–20",
+        "21–23",
+        "24–25",
+        "Prefer not to answer"
+      ],
+      "required": false,
+      "scoring": "broad age description only"
+    }
+  ],
+  "qve_specification": {
+    "meaning": "qualified visible exposure proxy; not cognitive attention",
+    "arms": [
+      "educational",
+      "story_form",
+      "promotional"
+    ],
+    "rule": "content card intersection ratio >= 0.50 continuously for >= 2.0 seconds while document visibility is visible and page is foreground; reset continuity when any predicate fails",
+    "denominator": "assigned content-arm sessions with a valid successful render; report load/render failures separately",
+    "event_names": [
+      "assignment_created",
+      "content_load_started",
+      "content_load_succeeded",
+      "content_load_failed",
+      "content_render_started",
+      "content_render_succeeded",
+      "content_render_failed",
+      "visibility_eligible_started",
+      "visibility_ratio_changed",
+      "visibility_eligible_ended",
+      "qve_qualified",
+      "exposure_interrupted",
+      "action_screen_shown",
+      "participant_action",
+      "session_ended",
+      "event_record_invalid"
+    ],
+    "required_event_fields": [
+      "event_id",
+      "study_id",
+      "participant_id",
+      "assignment_id",
+      "condition",
+      "stimulus_id",
+      "stimulus_version",
+      "stimulus_hash",
+      "player_version",
+      "event_name",
+      "client_monotonic_ms",
+      "client_wall_time_utc",
+      "server_received_at_utc",
+      "event_sequence",
+      "visibility_ratio_if_applicable",
+      "document_visibility_state",
+      "page_foreground_state",
+      "action_type_if_applicable",
+      "error_code_if_applicable"
+    ],
+    "duration": "derive from client monotonic time between qualifying visibility start and end; retain raw intervals; do not use wall-clock subtraction for duration",
+    "duplicate_policy": "event_id is unique per session; exact repeated event_id is idempotently ignored and counted; same event_id with conflicting payload invalidates the session event stream; retain a QA flag",
+    "interruption_policy": "visibility below threshold, hidden/background, reload, navigation, page close or technical interruption ends an interval; a new interval starts a new continuity period; no stitching across interruptions",
+    "invalid_session_policy": "assignment remains in ITT; QVE is missing/invalid if required assignment, stimulus, render, event sequence, time, visibility or foreground fields are absent/inconsistent; record a reason; never convert invalid to QVE=0",
+    "control_policy": "QVE not applicable in neutral control; never code control as QVE=0"
+  },
+  "actual_purchase": {
+    "status": "not measured",
+    "follow_up": "not part of this instrument version; requires separate protocol and consent"
+  },
+  "deferred_item_groups": [
+    "BASE03-BASE25 except BASE26-BASE27",
+    "BASE28-BASE36",
+    "POST14-POST18"
+  ],
+  "version_policy": "Any change to prompt, option, branching, event definition, timing or scoring increments this instrument version and updates Markdown, JSON and the consistency check together."
+}

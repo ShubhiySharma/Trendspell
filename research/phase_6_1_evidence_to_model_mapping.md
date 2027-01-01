@@ -1,0 +1,38 @@
+# Phase 6.1 — Evidence-to-model mapping
+
+**Evidence status checked 31 December 2026.** Directness is about matching the model’s defined feature/outcome and unit, not whether a paper uses a similar word.
+
+| Phase 2 stage / target | Evidence required for direct match | Sources with relevant evidence | Class and quality | What can be used now | What cannot be concluded |
+|---|---|---|---|---|---|
+| Attention: `q_A`, event conditional on exposure opportunity | Individual eligible exposure/impression plus defined view/attention event; platform, format, sponsor and dose; non-attenders and denominator. | Beauty/consumer reports describe discovery, following, video use; platform reports may give aggregate views. | **Contextual only** (PwC, Google/Kantar); no compatible open Indian event dataset. | Operational definitions and platform-specific context. | No `beta_a*`; survey exposure frequency or creator following is not attention. Aggregate engagement counts have no eligible-viewer denominator. |
+| Relevance: `q_R` from weighted topic/language/format/usefulness | Viewer×content measures for each component and a distinct relevance response or validated criterion. | Zenodo 2025 informativeness items; Frontiers content quality/perception; reports on product info/reviews. | Mostly **indirectly relevant**. | Candidate item wording and construct hypotheses. | Cannot identify the composite weights or logistic coefficients; informativeness/content quality are not exact relevance. |
+| Trust: `q_T` message/creator credibility | Named creator and recommendation, viewer-specific prior creator trust, post/item trust, creator-product fit, disclosure and clarity variation. | Zenodo credibility/trust items; IJAPT 2026; Frontiers 2026; PwC beauty aggregates. | **Directly relevant at construct level**, not at model estimand level. | Construct definition and likely dimensions; assess whether source and message trust need separate measures. | A general credibility scale or cross-sectional trust association does not estimate conditional `q_T` or any `beta_t*`. |
+| Affordability: `q_F` | Exact net INR offer and discount, linked viewer/category budget, price sensitivity and affordability/choice response under price variation. | PwC online-shopping report; Google/Kantar beauty; Quest Sampling price sensitivity claims. | **Indirect/contextual**; no public linked microdata. | Identify price, value, authenticity and product-fit concerns for study design. | Household MPCE, income bands, generic price sensitivity, or purchase percentages cannot estimate `beta_f*`, spend share or reference constants. |
+| Consideration: `q_C=q_A*q_C_given_A` | Known attention status, explicit product-level consideration outcome after content, measured relevant predictors and selection handling. | Academic studies measure intention/attitudes; industry reports describe discovery/research. | **Indirectly relevant**. | Clarify consideration versus intention and candidate survey constructs. | Searching/researching, brand attitude or intention is not the model’s conditional consideration event; no `beta_c*`. |
+| Purchase intention: baseline `q_0` and attributed `q_delta` | Product-specific baseline and post-exposure intention with horizon; exposure/control contrast; consideration and covariate linkage. | Zenodo items, academic SEM studies and PwC reports report stated intention/persuasion/self-reported purchase. Four-wave panel record describes repeated intention but files unavailable. | **Directly relevant to broad stated intention only**; indirect to model outcomes. | Construct language and directional associations; report descriptive intention distributions if data/access permit. | No source identifies baseline probability and exposure-attributed conditional transition. Stated intention is not a transaction and cross-sectional “persuaded” is not a causal effect. |
+| Engagement: `q_E` binary action conditional on attention | Named action and event window, impression/opportunity denominator, assigned content features, platform. Separate click/save/comment/share. | PwC self-reported brand-campaign engagement; academic self-report engagement; aggregate platform metrics. | **Indirect/contextual**. | Define candidate action types and platform distinctions. | “Engagement” Likert score cannot estimate action probability; likes per post cannot infer individual probability. No `beta_e*`. |
+
+## Evidence classes
+
+* **Directly relevant:** a source measures the same construct in an Indian target population but may still fail the model’s exact conditional endpoint. Current sources reach this class for trust/credibility and stated-intention constructs, not for full equation estimation.
+* **Indirectly relevant:** related construct or neighboring journey stage (e.g. informativeness for relevance; exposure frequency for attention; stated intention for consideration). Useful for measurement design, not coefficient transfer.
+* **Contextual only:** population, platform, beauty-market or aggregate channel facts without matched person×content outcomes.
+* **Not suitable:** source cannot verify India coverage; international results used as if Indian; proprietary/unavailable data; aggregate counts misrepresented as individual outcomes; or a variable is only named similarly.
+
+## Inputs and measurement units to keep distinct
+
+| Model field group | Current synthetic/scenario level | Evidence mapping caution |
+|---|---|---|
+| Viewer traits | Language, interests, budget, price sensitivity, trust, tolerance, shopping/research habits, format preferences | Self-reported demographics or income do not automatically validate generated values or latent traits. |
+| Creator | Credibility and category fit | Popularity/followers are not credibility; authenticity exists upstream but is not used in the current equations. |
+| Content/item | Format, language, topic, exposure opportunity/intensity, sponsorship/disclosure, usefulness, clarity, quality, entertainment, CTA | Must be measured/coded for the particular item and distinct from viewer reaction to it. |
+| Product | Category, price, discount, value | Exact offer/product keys are necessary for linkage; perceived value is not objective value. |
+| Viewer×product scenario | Involvement, familiarity, risk, social propensity, `q_0` | Pre-exposure measures and item-specific timing matter. A scenario constant cannot be estimated without outcome variation/design. |
+
+## Evidence-to-parameter disposition
+
+No source supplies all necessary pairings for direct estimation. Current status for every parameter family: attention `beta_a*` — not estimable; relevance `beta_r*` and four relevance weights — not estimable; trust `beta_t*` — not estimable; affordability `beta_f*` plus spend share/reference constants — not estimable; consideration `beta_c*` — not estimable; intention delta `beta_delta*` — not estimable; engagement `beta_e*` — not estimable. A study-level SEM coefficient cannot be copied into one of these logistic terms because scale, outcome, conditioning, covariates and design differ.
+
+## Candidate future evaluation uses
+
+The Zenodo response data could support an independent exploratory check of item distributions and whether its own stated constructs co-vary, with provenance caveats. Published Indian survey aggregates could check whether simulator summaries fall within broad reported descriptive patterns only where population and item wording align. Frontiers/IJAPT/SAGE construct findings may be used as hypotheses or qualitative plausibility references after the exact paper measures are checked. None currently qualifies as independent predictive evaluation of individual Phase 2 probabilities.

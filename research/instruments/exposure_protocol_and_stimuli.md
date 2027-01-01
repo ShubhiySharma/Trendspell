@@ -1,0 +1,85 @@
+# Exposure Protocol and Stimulus Prototypes — Version 0.2.1
+
+**Purpose:** standardized pilot materials and assignment procedure. All names, claims, product, price, creator, and narrative below are fictional. The first pilot can assess comprehension, player operation, manipulation separation and response burden only. It cannot support actual product affordability, testimonial credibility, conversion, or real-platform behavior claims.
+
+## 1. Fixed fictional product card
+
+Display before baseline intention and again during content as needed: **Nira Gentle Cleanser (fictional research prototype), 100 mL, hypothetical price ₹299. No real item is sold; no ingredient, efficacy, safety, dermatologist, or user claim is being made.** The price is a prototype value, not a real market observation. All participants see the same card in this pilot. Do not use the card to estimate price coefficients or actual purchase.
+
+## 2. Condition definitions
+
+One participant is assigned to exactly one of four arms: neutral no-content control, educational, first-person-story-form, or promotional. Assignment is 1:1:1:1 within approved blocks. All arms receive the same product card, creator label/profile (if retained after expert review), offer, language, player, notice, interval rule and action screen. The same visible notice appears in the same position in all four arms: **“Research prototype. The product and content are fictional and created for this study. The presenter is not making a real product endorsement.”** This notice is not a sponsorship manipulation. The control sees a neutral screen with the same notice and no creator message content. Participants may continue at any time; a common maximum interval must be set after usability review and before fielding. Do not describe equal assigned opportunity as equal actual exposure.
+
+### EDU — explanatory style
+
+“Research prototype: this is a fictional product and not a real endorsement. When comparing cleansers, you can check whether the product information is clear, whether the format fits your routine, and whether the stated price fits your budget. A product card can tell you what the maker claims, but this fictional card makes no real ingredient or performance claim. Open the study information card if you want to review the mock details.”
+
+### STORY — first-person-story form prototype, not a testimonial
+
+“Research prototype: this is a fictional product and not a real endorsement. Imagine a fictional person deciding how to compare cleansers: they look at the product information, think about whether it fits their routine, and check whether the stated price fits their budget. This is an invented example, not a report of anyone’s actual use or result. Open the study information card if you want to review the mock details.”
+
+### PROMO — promotional-form prototype
+
+“Research prototype: this is a fictional product and not a real endorsement. Take a look at Nira Gentle Cleanser, a fictional 100 mL item shown at a hypothetical ₹299. Consider whether the mock item and price suit your routine and budget. There is no real offer and no claim of a product result. Open the study information card if you want to review the mock details.”
+
+These scripts are not perfectly equivalent in wording; the treatment is the full message package. The randomized contrast identifies the effect of assignment to each script package against control (and pairwise package contrasts), not an isolated effect of style, usefulness, CTA wording, or any other bundled component. Pilot reviewers should check comprehension, claim equivalence, duration/readability, perceived style and whether the disclaimer overwhelms the manipulation. If a genuine testimonial condition is needed for the main experiment, it must use a real, substantiated, permissioned experience and truthful disclosure. Never invent a user’s experience or present this STORY script as one.
+
+## 3. Delivery and event protocol
+
+1. Verify consent and eligibility. Create pseudonymous `participant_id`; keep contact data elsewhere.
+2. Show the same fictional creator identity/profile only if it is retained in the frozen stimulus version, and show the fixed product card; collect the active baseline measures BASE26 and BASE27. Save timestamps/version. No style-specific content appears yet. **Do not administer a pre-style creator familiarity/trust baseline in instrument v0.3:** BASE08–10 are deferred and absent from the authoritative JSON. This corrects the stale procedure sentence; it does not establish that creator familiarity or relational trust is unnecessary for a later study with different creators or questions. Any such addition requires a separately reviewed instrument/protocol version before use.
+3. Randomize after BASE26/BASE27 using a stored assignment list. Collector cannot select/reassign. Save assignment, block/list version, custody record and assignment timestamp. Keep every assigned participant in the assignment-based analysis set, including early exits and technical failures.
+4. Present the assigned screen. The participant may continue early; a common maximum interval is to be frozen after usability testing. Show the same research notice in all arms. Log the event sequence described in Section 8. Text scripts have different wording/specificity and are fixed treatment packages; record dwell and interruptions, but do not use them to claim equal cognitive exposure.
+5. Show the same action screen in every arm. Log whether it rendered and whether each action was available, and log the first open/save/continue activation. Then present post-survey items, with POST10 first. Do not exclude participants for low QVE or dislike in the primary assignment estimand. POST02–07 are content-arm only; store control as not presented. POST01 is also content-arm only. Notice questions POST08/09 apply to every arm because the notice is shown in all arms.
+6. Save a row with condition, stimulus version, player version, locale, and event-missing reason. Technical failure means opportunity missing, not “no attention/action.”
+
+## 4. Randomization specification
+
+Allocation unit: participant; between-subject assignment; one assignment per participant. Allocation: 1:1:1:1 permuted blocks. Language stratification may be used only if each arm can be allocated adequately within the actual strata; the single fixed creator/stimulus in this feasibility study is not a useful randomization stratum. The final block sizes, generation method, seed/list custody, allocation access and concealment need method/IT review and must be frozen before fielding. Store the assignment record and list/version under restricted access; do not publish a seed if it permits outcome-driven reassignment. Baseline precedes assignment; the action screen follows the assigned interval; POST10 is the first post-survey item.
+
+## 5. Required controls and manipulation checks
+
+Record exact product/card, price, creator, language, format, runtime, disclosure notice, CTA and script hashes/versions. Use one creator/presenter rendering across styles or text-only equal presentation in the prototype; do not mix voice/avatar quality. Ask POST13 style recall plus clarity/usefulness and creator/message perception items. These are checks and outcomes, not proof of construct validity. If condition differences arise from multiple attributes, report package effects.
+
+## 6. Main-study replacement gates
+
+Before main recruitment: (a) choose real or fictional stimulus strategy with ethics and claims review; (b) secure creator and asset rights; (c) verify every factual statement; (d) define sponsorship/disclosure; (e) decide whether real SKU and real price are required; (f) finish translations and pilot comprehension; (g) predeclare attention event, primary outcome, missingness rules and ITT estimand. If actual testimonial credibility is the target, the fictional STORY arm is not usable evidence for that target.
+
+## 7. Measurement and estimand rules (decision update)
+
+- **Primary outcome:** POST10 response state: five ordered ratings (1–5) plus the separate nominal “Not enough information” state, asked after the assigned interval in every arm. Estimate the assignment-based six-state distribution using adjusted multinomial logistic regression with baseline BASE27 response state and approved randomization blocks; report marginal category probabilities and probability-point contrasts for each content package versus neutral control, with Holm adjustment across the three planned contrasts. Keep all randomized participants in the target estimand. Report outcome response and each reason-specific missing state by arm. The main-study plan uses multiple imputation under a prespecified MAR assumption and a pattern-mixture/tipping-point sensitivity analysis for departures toward lower/higher consideration; the statistician must approve and preregister details. Complete-case results are sensitivity/descriptive only. Do not dichotomize post hoc. A secondary proportional-odds analysis may use ratings 1–5 only and is conditional on not choosing “Not enough information.”
+- **Secondary outcomes:** POST11 stated purchase likelihood (0–100, same offer/horizon as BASE26); POST12 any logged study-player action (binary); QVE (binary operational proxy among successfully rendered content assignments); post relevance/usefulness and post creator/message ratings (ordinal and content-arm only); POST19 subjective affordability (ordinal; BASE28 is deferred/removed in v0.3). These are distinct outcomes, not interchangeable labels for Phase 2 probabilities.
+- **Conditional denominators:** QVE denominator is successful render opportunities in content arms. POST12 ITT denominator is randomized participants offered the same functioning button opportunity; missing on player failure/no opportunity. QVE-positive action rate may be secondary and selected. Relevance/message trust denominators are content-arm participants with successful presentation and an answer; report control as not applicable. Affordability is measured after the common offer card and does not require content exposure.
+- **Intention:** BASE26 and POST11 are stated likelihood ratings. Their arm-level change/contrast is estimable; no individual causal `q_delta` is observed. `q_0` remains an external scenario input unless separately justified by a measurement model; BASE26/100 is a descriptive candidate only, not calibrated purchase probability. Actual purchase requires a separate outcome source and follow-up protocol.
+- **Repeated measures and identifiers:** participant is the randomization unit; retain one participant ID with baseline/post occasion IDs, assignment ID, condition, block, creator ID, product ID, offer ID, exact stimulus ID/version/hash, player version and event IDs/timestamps. Do not treat repeated baseline/post rows as independent participants.
+
+## 8. Study-player event specification
+
+QVE is a **qualified visible exposure proxy**, not cognitive attention. The text-card rule is: content-card intersection ratio is at least 0.50 continuously for at least 2.0 seconds while the document is visible and the page has focus. Any predicate failure resets the continuous-duration timer; do not stitch across interruptions. The proportion is geometric viewport intersection for the versioned content-card element. Browser-observable geometry cannot prove absence of all occlusion or that text was read. Keep QVE derived from raw events with a derivation version.
+
+| Event name | Definition / required transition | Missing or invalid behavior |
+|---|---|---|
+| `assignment_created` | Server/player records one immutable participant, assignment, arm, block/list version, stimulus ID/version/hash and assignment time before rendering. | Missing assignment or duplicate conflicting assignment invalidates the session; participant remains in assigned set if randomization record exists. |
+| `content_load_started` | Requested stimulus resource begins loading; record resource/version and event time. | Not itself a render or exposure. |
+| `content_load_succeeded` / `content_load_failed` | Required stimulus data are ready or a coded load error occurs. | Failure is a technical outcome and no QVE; never recode as QVE=0. |
+| `content_render_started` | Player attempts to paint the assigned card in its intended layout. | Retain attempt even if paint fails. |
+| `content_render_succeeded` / `content_render_failed` | Player confirms the assigned element was painted/laid out, with element and viewport dimensions. | DOM load alone is insufficient. Failure means no valid QVE opportunity. |
+| `visibility_eligible_started` | Card intersection ratio reaches ≥0.50 while document visibility is visible and page has focus; begin a monotonic-duration interval. | Start a new interval only after all predicates become true. |
+| `visibility_ratio_changed` | Record each threshold-relevant intersection-ratio change, visibility/focus state and timestamp. | Missing sequence/state needed to reconstruct continuity makes QVE invalid/missing. |
+| `visibility_eligible_ended` | Ratio falls below 0.50 or document becomes hidden/page loses focus; close interval and reset timer. | Do not join intervals. |
+| `qve_qualified` | Derived event after one uninterrupted qualifying interval reaches 2.0 seconds. Emit at most once per assignment; retain raw intervals. | Derived QVE is missing, not false, if required raw records are absent or invalid. |
+| `exposure_interrupted` | Reload, navigation, page close, player error or other interruption; record reason, whether recoverable and whether the participant returned. | Do not stitch pre/post-interruption intervals. Preserve assignment and interruption reason. |
+| `action_screen_shown` | Common action screen is visibly rendered and each button’s enabled state is logged. | Without a functioning opportunity, POST12 is `not_presented`/`technical_failure`, not 0. |
+| `participant_action` | First activation of open-info, save, or continue; record action type and action/event ID. | No activation with a valid screen and normal session end is non-action; absent/invalid log is missing. Preserve subsequent distinct actions, but derive any-action once. |
+| `session_ended` | Participant completes, exits, times out or closes; record end reason and last valid sequence. | Abrupt close without end record is an interrupted session, not assumed completion. |
+| `event_record_invalid` | QA marks conflicting duplicate, impossible order, missing required field or unreconstructable clock/sequence. | Mark affected event/session and reason; QVE/action status is invalid/missing as affected, never zero by default. |
+
+Every event must include `event_id`, `study_id`, pseudonymous `participant_id`, `assignment_id`, `condition`, `stimulus_id`, `stimulus_version`, `stimulus_hash`, `player_version`, `event_name`, monotonically increasing `event_sequence`, `client_monotonic_ms`, `client_wall_time_utc` and `server_received_at_utc`. When applicable also record `visibility_ratio_if_applicable`, `document_visibility_state`, `page_foreground_state`, `action_type_if_applicable` and `error_code_if_applicable`. Record viewport/card dimensions on render and resize. Do not collect IP, full URLs with identifiers, fingerprint or unneeded device data; if infrastructure logs them automatically, inventory and minimize them under institutional review.
+
+Measure duration only using the client monotonic clock between qualifying start/end records. Keep server receipt time for audit/order checks, not exposure duration. Duplicate policy: exact same `event_id` and payload is idempotently ignored and counted; same ID with different payload invalidates the event stream. A sequence gap affecting a required interval, impossible event ordering, missing assignment/stimulus identity, clock reset without a new session, missing ratio/focus state, or absent render-success record makes QVE invalid/missing for that assignment. Reload starts a new interval after a new render; no stitching. Control has no QVE and must not be coded as zero.
+
+Before recruitment, test each success/failure path (load failure, render failure, resize, scroll, hide/blur, return, reload, early continue, maximum interval, action disabled, duplicate event, sequence gap, abrupt close) and verify QVE is reproducible from stored raw events. Fix the maximum interval and exact player behavior after usability testing; those are unresolved operational settings, not evidence of attention.
+
+## Change log
+
+- **Version 0.2.1 (2026-12-31):** removed the obsolete Step 2 instruction to administer pre-style creator familiarity/trust items. The active authoritative instrument JSON v0.3 does not contain BASE08–10 and marks them deferred; the fictional creator is intended to be unfamiliar. No questionnaire item, scoring rule, stimulus, arm or behavioural model was changed. Future creator familiarity/trust measurement remains a separate research decision and would require a reviewed instrument/protocol version.

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "benchmark_id": "demo_synthetic_reference_v1",
+  "source_id": "synthetic_test_fixture",
+  "dataset_year": "not applicable",
+  "geographic_scope": "not applicable; generated fixture only",
+  "population_definition_id": "trendspell.phase1.synthetic_viewers.age_18_25.v1",
+  "population_definition": "Synthetic software fixture aligned to the declared Phase 1 viewer age range; this is not a real Indian population sample.",
+  "evidence_class": "synthetic_test_fixture",
+  "dimensions": [
+    {
+      "dimension_id": "age_18_21_vs_22_25",
+      "label": "Illustrative viewer age groups",
+      "population_field": "age",
+      "source_variable": "fixture_age",
+      "value_mapping": {
+        "18": "18-21",
+        "19": "18-21",
+        "20": "18-21",
+        "21": "18-21",
+        "22": "22-25",
+        "23": "22-25",
+        "24": "22-25",
+        "25": "22-25"
+      },
+      "reference_denominator": {
+        "label": "fixture persons in declared 18–25 comparison group",
+        "value": 100,
+        "unit": "synthetic fixture persons"
+      },
+      "reference_counts": {
+        "18-21": 45,
+        "22-25": 55
+      },
+      "reference_missing_count": 0,
+      "missing_data_treatment": "exclude",
+      "missing_category": null,
+      "transformation": "Map integer ages 18–21 and 22–25 into two illustrative bins.",
+      "assumptions": ["Fixture values are invented for software demonstration only.", "They are not Indian population statistics."]
+    },
+    {
+      "dimension_id": "phase1_city_type",
+      "label": "Illustrative existing Phase 1 city type categories",
+      "population_field": "city_type",
+      "source_variable": "fixture_city_type",
+      "value_mapping": {
+        "Tier 1": "Tier 1",
+        "Tier 2": "Tier 2",
+        "Tier 3": "Tier 3",
+        "Rural": "Rural"
+      },
+      "reference_denominator": {
+        "label": "fixture persons with a mapped Phase 1 city type",
+        "value": 100,
+        "unit": "synthetic fixture persons"
+      },
+      "reference_counts": {
+        "Tier 1": 25,
+        "Tier 2": 25,
+        "Tier 3": 25,
+        "Rural": 25
+      },
+      "reference_missing_count": 0,
+      "missing_data_treatment": "exclude",
+      "missing_category": null,
+      "transformation": "Use Phase 1 city_type labels as-is; no Census or survey geography equivalence is asserted.",
+      "assumptions": ["The category labels are software fixture values, not sourced geographic estimates."]
+    }
+  ]
+}

@@ -11,4 +11,6 @@ __pycache__/
 dist/
 build/
 *.egg-info/
+data/benchmarks/local/
+data/reference/phase_4/zenodo_16424522/
 

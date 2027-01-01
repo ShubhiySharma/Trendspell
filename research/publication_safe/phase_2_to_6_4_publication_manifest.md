@@ -1,0 +1,154 @@
+# Trendspell publication candidate manifest
+
+**Scope:** Phase 2 through Phase 6.4. This is a review manifest, not an index/staging operation.
+
+**Candidate path count: 129**
+
+## Candidate paths
+
+- `.gitignore`
+- `data/generated/experiments/skincare_content_strategy/experiment_config.json`
+- `data/generated/experiments/skincare_content_strategy/full_results.json`
+- `data/generated/experiments/skincare_content_strategy/pairwise_comparisons.json`
+- `data/generated/experiments/skincare_content_strategy/parameter_set.json`
+- `data/generated/experiments/skincare_content_strategy/randomization_metadata.json`
+- `data/generated/experiments/skincare_content_strategy/report.md`
+- `data/generated/experiments/skincare_content_strategy/reproduction.md`
+- `data/generated/experiments/skincare_content_strategy/resolved_variants.json`
+- `data/generated/experiments/skincare_content_strategy/segment_membership.json`
+- `data/generated/experiments/skincare_content_strategy/viewer_snapshot.json`
+- `examples/population_benchmark_test_fixture.json`
+- `examples/population_benchmark_test_output.json`
+- `README.md`
+- `research/data_registry.json`
+- `research/instruments/baseline_questionnaire.md`
+- `research/instruments/exposure_protocol_and_stimuli.md`
+- `research/instruments/instrument_spec.json`
+- `research/instruments/participant_information_and_consent.md`
+- `research/phase_2_behavioural_model.md`
+- `research/phase_3_experiment_engine.md`
+- `research/phase_4_1_public_dataset_audit.md`
+- `research/phase_4_2_real_audience_study_design.md`
+- `research/phase_4_3_measurement_instruments.md`
+- `research/phase_4_4_pilot_protocol.md`
+- `research/phase_4_4_pilot_validation_plan.md`
+- `research/phase_4_5_data_collection_plan.md`
+- `research/phase_4_5_data_dictionary.md`
+- `research/phase_4_5_main_study_protocol.md`
+- `research/phase_4_6_calibration_methodology.md`
+- `research/phase_4_6_model_validation_report.md`
+- `research/phase_4_6_statistical_calibration_report.md`
+- `research/phase_4_behavioural_calibration_research.md`
+- `research/phase_4_behavioural_model_measurement_alignment.md`
+- `research/phase_4_cognitive_interview_plan.md`
+- `research/phase_4_cognitive_interview_report.md`
+- `research/phase_4_document_contradiction_register.md`
+- `research/phase_4_document_status_register.md`
+- `research/phase_4_ethics_preparation_checklist.md`
+- `research/phase_4_expert_outreach_guide.md`
+- `research/phase_4_external_review_brief.md`
+- `research/phase_4_external_review_readiness.md`
+- `research/phase_4_measurement_decision_register.md`
+- `research/phase_4_remediation_report.md`
+- `research/phase_4_review_feedback_template.md`
+- `research/phase_4_reviewer_questions.md`
+- `research/phase_5_1_benchmarking_guide.md`
+- `research/phase_5_2_implementation_status.md`
+- `research/phase_5_2_mospi_dataset_audit.md`
+- `research/phase_5_2_variable_mapping.md`
+- `research/phase_5_2_weighted_aggregate_design.md`
+- `research/phase_5_3_alternative_dataset_audit.md`
+- `research/phase_5_3_dataset_suitability_comparison.md`
+- `research/phase_5_3_implementation_decision.md`
+- `research/phase_5_3_viewer_compatibility_matrix.md`
+- `research/phase_5_4_benchmark_denominator_design.md`
+- `research/phase_5_4_implementation_readiness.md`
+- `research/phase_5_4_official_clarification_questions.md`
+- `research/phase_5_4_plfs_access_permission_audit.md`
+- `research/phase_5_4_plfs_methodology_review.md`
+- `research/phase_5_behavioural_evidence_strategy.md`
+- `research/phase_5_dataset_inventory.md`
+- `research/phase_5_evidence_data_foundation.md`
+- `research/phase_5_implementation_roadmap.md`
+- `research/phase_5_model_training_evaluation_strategy.md`
+- `research/phase_5_population_grounding_strategy.md`
+- `research/phase_6_1_dataset_inventory.md`
+- `research/phase_6_1_evidence_gap_analysis.md`
+- `research/phase_6_1_evidence_quality_assessment.md`
+- `research/phase_6_1_evidence_to_model_mapping.md`
+- `research/phase_6_1_indian_behavioural_evidence_audit.md`
+- `research/phase_6_1_recommended_evidence_strategy.md`
+- `research/phase_6_2_candidate_question_assessment.md`
+- `research/phase_6_2_dataset_inspection_report.md`
+- `research/phase_6_2_estimand_specification.md`
+- `research/phase_6_2_statistical_feasibility.md`
+- `research/phase_6_2_trendspell_integration_assessment.md`
+- `research/phase_6_3_data_quality_report.md`
+- `research/phase_6_3_descriptive_analysis.md`
+- `research/phase_6_3_ordinal_association_results.md`
+- `research/phase_6_3_robustness_assessment.md`
+- `research/phase_6_3_trendspell_interpretation.md`
+- `research/phase_6_4_dataset_provenance_audit.md`
+- `research/phase_6_4_measurement_documentation.md`
+- `research/phase_6_4_model_relevance_assessment.md`
+- `research/phase_6_4_phase_6_3_interpretation_review.md`
+- `research/phase_6_4_sampling_documentation.md`
+- `research/publication_safe/data_access_publication_note.md`
+- `research/publication_safe/phase_2_to_6_4_publication_manifest.md`
+- `research/publication_safe/phase_4_external_review_preparation_summary.md`
+- `research/publication_safe/phase_4_final_readiness_report_publication_safe.md`
+- `research/publication_safe/phase_4_milestone_tracker_publication_safe.md`
+- `research/publication_safe/phase_6_3_aggregate_results_publication_safe.json`
+- `research/scripts/phase_6_3_zenodo_ordinal_analysis.mjs`
+- `scripts/benchmark_population.py`
+- `scripts/check_phase4_instrument_consistency.mjs`
+- `scripts/run_skincare_content_strategy.py`
+- `src/trendspell/behavioural/__init__.py`
+- `src/trendspell/behavioural/__main__.py`
+- `src/trendspell/behavioural/aggregation.py`
+- `src/trendspell/behavioural/cli.py`
+- `src/trendspell/behavioural/decisions.py`
+- `src/trendspell/behavioural/features.py`
+- `src/trendspell/behavioural/parameters.py`
+- `src/trendspell/behavioural/probabilities.py`
+- `src/trendspell/behavioural/simulator.py`
+- `src/trendspell/benchmarking/__init__.py`
+- `src/trendspell/benchmarking/comparison.py`
+- `src/trendspell/benchmarking/models.py`
+- `src/trendspell/benchmarking/registry.py`
+- `src/trendspell/experiments/__init__.py`
+- `src/trendspell/experiments/aggregation.py`
+- `src/trendspell/experiments/comparisons.py`
+- `src/trendspell/experiments/definitions.py`
+- `src/trendspell/experiments/explanations.py`
+- `src/trendspell/experiments/pairing.py`
+- `src/trendspell/experiments/resolution.py`
+- `src/trendspell/experiments/runner.py`
+- `src/trendspell/experiments/segments.py`
+- `src/trendspell/experiments/sensitivity.py`
+- `src/trendspell/models/behavioural.py`
+- `src/trendspell/models/behavioural_summary.py`
+- `src/trendspell/models/content.py`
+- `src/trendspell/models/experiment.py`
+- `src/trendspell/models/experiment_results.py`
+- `src/trendspell/models/scenario.py`
+- `tests/test_behavioural_engine.py`
+- `tests/test_benchmarking.py`
+- `tests/test_skincare_content_strategy_integration.py`
+
+## Excluded categories
+
+- Original Zenodo source files under `data/reference/phase_4/zenodo_16424522/`: source reuse/consent concerns remain; the directory is ignored.
+- Original Phase 6.3 aggregate JSON and CSV files under `research/results/phase_6_3/`: withheld pending data-use and participant-consent review. A neutral-source-label derivative is proposed separately.
+- All Phase 6.5 research documents, script, and generated outputs: outside this synchronization scope.
+- Four reviewer-contact records: shortlist, outreach tracker, personalized outreach messages, and expert review log. They contain candidate identities and/or contact details and are not included.
+- Original Phase 4 milestone tracker and final readiness report: preserved locally; separate publication-safe derivatives remove the two prospective reviewer names.
+- Local benchmark inputs under `data/benchmarks/local/`: ignored and not part of the candidate set.
+- `.venv/`, cache/build artifacts, environment files, and credential files: excluded by ignore rules or absent.
+
+## Included research outputs and limitations
+
+- Phase 6.3 reproducibility script remains included; it accepts an input CSV path and contains no embedded response data or hardcoded source filename.
+- The Phase 6.3 neutral-source-label JSON derivative retains the prior aggregate values, cites Zenodo record 16424522, and documents unresolved provenance/consent limits.
+- Phase 1 files are already tracked on GitHub and are not proposed for re-addition.
+- Nothing in this manifest has been staged, committed, or pushed.

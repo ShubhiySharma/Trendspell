@@ -1,0 +1,230 @@
+[
+  {
+    "changed_from_educational": [],
+    "content": {
+      "call_to_action": 0.45,
+      "clarity": 0.88,
+      "content_id": "CONTENT-SKINCARE-COMPARISON",
+      "disclosure_clarity": 0.5,
+      "entertainment": 0.35,
+      "exposure_intensity": 0.65,
+      "exposure_opportunity": true,
+      "format": "Short videos",
+      "languages": [
+        "Tamil"
+      ],
+      "promotion_irritation": 0.1,
+      "quality": 0.86,
+      "sponsored": false,
+      "topic_terms": [
+        "Skincare",
+        "Ingredient education",
+        "Skin barrier"
+      ],
+      "usefulness": 0.92
+    },
+    "creator": {
+      "audience_age_range": [
+        19,
+        24
+      ],
+      "audience_interests": [
+        "Wellness",
+        "Skincare",
+        "Beauty"
+      ],
+      "audience_location_type": "Tier 3",
+      "authenticity_score": 0.628,
+      "brand_category_fit": {
+        "General lifestyle": 0.556,
+        "Skincare": 0.978
+      },
+      "content_formats": [
+        "Short videos",
+        "Long-form video",
+        "Reels"
+      ],
+      "content_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "content_style": "Educational",
+      "creator_id": "C001",
+      "credibility_score": 0.555,
+      "follower_range": "Micro",
+      "niche": "Skincare",
+      "platform": "YouTube",
+      "primary_language": "Tamil",
+      "sponsorship_frequency": "Regular",
+      "sub_niche": "Sun care"
+    },
+    "label": "Educational",
+    "product": {
+      "brand_id": "BRAND-SYNTHETIC-01",
+      "category": "Skincare",
+      "discount_inr": 100.0,
+      "price_inr": 999.0,
+      "product_id": "P-SYNTHETIC-SKINCARE-01",
+      "product_value": 0.7
+    },
+    "variant_id": "educational"
+  },
+  {
+    "changed_from_educational": [
+      "content.call_to_action",
+      "content.clarity",
+      "content.entertainment",
+      "content.quality",
+      "content.topic_terms",
+      "content.usefulness"
+    ],
+    "content": {
+      "call_to_action": 0.4,
+      "clarity": 0.92,
+      "content_id": "CONTENT-SKINCARE-COMPARISON",
+      "disclosure_clarity": 0.5,
+      "entertainment": 0.72,
+      "exposure_intensity": 0.65,
+      "exposure_opportunity": true,
+      "format": "Short videos",
+      "languages": [
+        "Tamil"
+      ],
+      "promotion_irritation": 0.1,
+      "quality": 0.91,
+      "sponsored": false,
+      "topic_terms": [
+        "Skincare",
+        "Product experience",
+        "Routine review"
+      ],
+      "usefulness": 0.75
+    },
+    "creator": {
+      "audience_age_range": [
+        19,
+        24
+      ],
+      "audience_interests": [
+        "Wellness",
+        "Skincare",
+        "Beauty"
+      ],
+      "audience_location_type": "Tier 3",
+      "authenticity_score": 0.628,
+      "brand_category_fit": {
+        "General lifestyle": 0.556,
+        "Skincare": 0.978
+      },
+      "content_formats": [
+        "Short videos",
+        "Long-form video",
+        "Reels"
+      ],
+      "content_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "content_style": "Educational",
+      "creator_id": "C001",
+      "credibility_score": 0.555,
+      "follower_range": "Micro",
+      "niche": "Skincare",
+      "platform": "YouTube",
+      "primary_language": "Tamil",
+      "sponsorship_frequency": "Regular",
+      "sub_niche": "Sun care"
+    },
+    "label": "Testimonial-style",
+    "product": {
+      "brand_id": "BRAND-SYNTHETIC-01",
+      "category": "Skincare",
+      "discount_inr": 100.0,
+      "price_inr": 999.0,
+      "product_id": "P-SYNTHETIC-SKINCARE-01",
+      "product_value": 0.7
+    },
+    "variant_id": "testimonial"
+  },
+  {
+    "changed_from_educational": [
+      "content.call_to_action",
+      "content.clarity",
+      "content.entertainment",
+      "content.quality",
+      "content.topic_terms",
+      "content.usefulness",
+      "content.promotion_irritation"
+    ],
+    "content": {
+      "call_to_action": 0.95,
+      "clarity": 0.75,
+      "content_id": "CONTENT-SKINCARE-COMPARISON",
+      "disclosure_clarity": 0.5,
+      "entertainment": 0.45,
+      "exposure_intensity": 0.65,
+      "exposure_opportunity": true,
+      "format": "Short videos",
+      "languages": [
+        "Tamil"
+      ],
+      "promotion_irritation": 0.8,
+      "quality": 0.72,
+      "sponsored": false,
+      "topic_terms": [
+        "Skincare",
+        "Budget deals",
+        "Product promotion"
+      ],
+      "usefulness": 0.45
+    },
+    "creator": {
+      "audience_age_range": [
+        19,
+        24
+      ],
+      "audience_interests": [
+        "Wellness",
+        "Skincare",
+        "Beauty"
+      ],
+      "audience_location_type": "Tier 3",
+      "authenticity_score": 0.628,
+      "brand_category_fit": {
+        "General lifestyle": 0.556,
+        "Skincare": 0.978
+      },
+      "content_formats": [
+        "Short videos",
+        "Long-form video",
+        "Reels"
+      ],
+      "content_languages": [
+        "Tamil",
+        "English",
+        "Hindi"
+      ],
+      "content_style": "Educational",
+      "creator_id": "C001",
+      "credibility_score": 0.555,
+      "follower_range": "Micro",
+      "niche": "Skincare",
+      "platform": "YouTube",
+      "primary_language": "Tamil",
+      "sponsorship_frequency": "Regular",
+      "sub_niche": "Sun care"
+    },
+    "label": "Promotional",
+    "product": {
+      "brand_id": "BRAND-SYNTHETIC-01",
+      "category": "Skincare",
+      "discount_inr": 100.0,
+      "price_inr": 999.0,
+      "product_id": "P-SYNTHETIC-SKINCARE-01",
+      "product_value": 0.7
+    },
+    "variant_id": "promotional"
+  }
+]
